@@ -107,6 +107,7 @@ export function InformationPage({ path }) {
           <p className="leadership-title">{founder.title}, Simplified Management</p>
           <p>{founder.bio}</p>
           <p className="leadership-links">
+            <a className="quiet-link" href={founder.linkedin} target="_blank" rel="noopener">LinkedIn</a>
             {founder.companies.map(([label, href]) => (
               <a key={label} className="quiet-link" href={href} target="_blank" rel="noopener noreferrer">{label}</a>
             ))}
