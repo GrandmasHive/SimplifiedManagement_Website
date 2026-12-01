@@ -419,3 +419,9 @@
     margin-top: 10px;
   }
 }
+
+.footer-bottom a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

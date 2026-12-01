@@ -8,6 +8,7 @@ import { features, teamNote } from "../data/content";
 import { productJourneys } from "../data/productJourneys";
 import { competitors, comparisonBenefits, comparisonCapabilities } from "../data/comparisons";
 import { productRoutes, informationPages, legalPages } from "../data/footerPages";
+import { founder } from "../data/leadership";
 
 function Page({ children }) {
   return <main id="main" tabIndex="-1">{children}</main>;
@@ -97,6 +98,19 @@ export function InformationPage({ path }) {
             <p>{teamNote}</p>
             <cite>The Simplified Management team · Pune, India</cite>
           </blockquote>
+        </section>
+      )}
+      {path === "/about" && (
+        <section id="leadership" className="section container leadership">
+          <p className="eyebrow">LEADERSHIP</p>
+          <h2>{founder.name}</h2>
+          <p className="leadership-title">{founder.title}, Simplified Management</p>
+          <p>{founder.bio}</p>
+          <p className="leadership-links">
+            {founder.companies.map(([label, href]) => (
+              <a key={label} className="quiet-link" href={href} target="_blank" rel="noopener noreferrer">{label}</a>
+            ))}
+          </p>
         </section>
       )}
       <PageCta />

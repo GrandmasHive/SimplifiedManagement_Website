@@ -699,3 +699,21 @@ main:focus {
     overflow-wrap: anywhere;
   }
 }
+
+.leadership {
+  max-width: 760px;
+  scroll-margin-top: 96px;
+}
+.leadership h2 {
+  margin-bottom: 4px;
+}
+.leadership .leadership-title {
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+.leadership .leadership-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin-top: 16px;
+}

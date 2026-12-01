@@ -1,5 +1,6 @@
 import Brand from "../ui/Brand";
 import Icon from "../ui/Icon";
+import { founder } from "../../data/leadership";
 
 const groups = {
   Product: [
@@ -64,7 +65,7 @@ export default function Footer() {
           ))}
         </div>
         <div className="footer-bottom">
-          <span>© {new Date().getFullYear()} Simplified Management. All rights reserved.</span>
+          <span>© {new Date().getFullYear()} Simplified Management. All rights reserved. Founded by <a href="/about#leadership">{founder.name}</a>, {founder.title}.</span>
           <span>Proudly made in India</span>
         </div>
       </div>
