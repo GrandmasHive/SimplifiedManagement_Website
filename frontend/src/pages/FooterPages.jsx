@@ -8,7 +8,13 @@ import { features, teamNote } from "../data/content";
 import { productJourneys } from "../data/productJourneys";
 import { competitors, comparisonBenefits, comparisonCapabilities } from "../data/comparisons";
 import { productRoutes, informationPages, legalPages } from "../data/footerPages";
-import { founder } from "../data/leadership";
+import { founder, team, initials } from "../data/leadership";
+
+function Headshot({ name, photo, large }) {
+  return photo
+    ? <img className={`headshot${large ? " headshot--lg" : ""}`} src={photo} alt={`${name}, Simplified Management`} width={large ? 160 : 80} height={large ? 160 : 80} />
+    : <div className={`headshot headshot--initials${large ? " headshot--lg" : ""}`} aria-hidden="true">{initials(name)}</div>;
+}
 
 function Page({ children }) {
   return <main id="main" tabIndex="-1">{children}</main>;
@@ -103,15 +109,34 @@ export function InformationPage({ path }) {
       {path === "/about" && (
         <section id="leadership" className="section container leadership">
           <p className="eyebrow">LEADERSHIP</p>
-          <h2>{founder.name}</h2>
-          <p className="leadership-title">{founder.title}, Simplified Management</p>
-          <p>{founder.bio}</p>
-          <p className="leadership-links">
-            <a className="quiet-link" href={founder.linkedin} target="_blank" rel="noopener">LinkedIn</a>
-            {founder.companies.map(([label, href]) => (
-              <a key={label} className="quiet-link" href={href} target="_blank" rel="noopener noreferrer">{label}</a>
-            ))}
-          </p>
+          <div className="leadership-founder">
+            <Headshot name={founder.name} photo={founder.photo} large />
+            <div>
+              <h2>{founder.name}</h2>
+              <p className="leadership-title">{founder.title}, Simplified Management</p>
+              <p>{founder.bio}</p>
+              <p className="leadership-links">
+                <a className="quiet-link" href={founder.linkedin} target="_blank" rel="noopener">LinkedIn</a>
+                {founder.companies.map(([label, href]) => (
+                  <a key={label} className="quiet-link" href={href} target="_blank" rel="noopener noreferrer">{label}</a>
+                ))}
+              </p>
+            </div>
+          </div>
+          {team.length > 0 && (
+            <ul className="leadership-team">
+              {team.map(m => (
+                <li key={m.name} className="leadership-card">
+                  <Headshot name={m.name} photo={m.photo} />
+                  <div>
+                    <strong>{m.name}</strong>
+                    <span>{m.title}</span>
+                    {m.linkedin && <a className="quiet-link" href={m.linkedin} target="_blank" rel="noopener">LinkedIn</a>}
+                  </div>
+                </li>
+              ))}
+            </ul>
+          )}
         </section>
       )}
       <PageCta />

@@ -701,7 +701,7 @@ main:focus {
 }
 
 .leadership {
-  max-width: 760px;
+  max-width: 960px;
   scroll-margin-top: 96px;
 }
 .leadership h2 {
@@ -716,4 +716,59 @@ main:focus {
   flex-wrap: wrap;
   gap: 8px 24px;
   margin-top: 16px;
+}
+
+.leadership-founder {
+  display: flex;
+  gap: 32px;
+  align-items: flex-start;
+}
+.headshot {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.headshot--lg {
+  width: 160px;
+  height: 160px;
+}
+.headshot--initials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e8eef7;
+  color: #153e75;
+  font-weight: 700;
+  font-size: 22px;
+}
+.headshot--lg.headshot--initials {
+  font-size: 44px;
+}
+.leadership-team {
+  list-style: none;
+  padding: 0;
+  margin: 48px 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+.leadership-card {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 18px;
+}
+.leadership-card div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+@media (max-width: 640px) {
+  .leadership-founder {
+    flex-direction: column;
+  }
 }
