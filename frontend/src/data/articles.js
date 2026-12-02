@@ -1,6 +1,547 @@
 // Imported from the published Simplified Management blog; no generated article copy.
 export const articles = [
   {
+    "readTime": "5 min read",
+    "summary": "New central and state homestay support asks owners to prove occupancy and compliance on paper. Sanket Modi says start the records first.",
+    "category": "Operations",
+    "slug": "homestay-owners-need-records-before-subsidies",
+    "sourceUrl": "https://hospitalitytechedition.com/opinion/homestay-owners-need-records-before-subsidies/",
+    "sections": [
+      {
+        "paragraphs": [
+          "By Sanket Modi, Managing Director, Simplified Management.",
+          "On 29 November the Ministry of Tourism, through the Press Information Bureau, published a long backgrounder on rural tourism in India. For anyone running a homestay, the useful part is the support now on offer, and most of it asks the owner to prove something on paper. My position is that homestay owners should set up their guest and booking records before they apply for any of this money, and keep them the same way every day after."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "By Sanket Modi, Managing Director, Simplified Management."
+          },
+          {
+            "type": "paragraph",
+            "text": "On 29 November the Ministry of Tourism, through the Press Information Bureau, published a long backgrounder on rural tourism in India. For anyone running a homestay, the useful part is the support now on offer, and most of it asks the owner to prove something on paper. My position is that homestay owners should set up their guest and booking records before they apply for any of this money, and keep them the same way every day after."
+          }
+        ],
+        "title": ""
+      },
+      {
+        "paragraphs": [
+          "Under the Dharti Aaba Janjatiya Gram Utkarsh Abhiyan, launched in 2025-26 as a sub-scheme of Swadesh Darshan, the government is targeting 1,000 tribal homestays. The scheme provides up to ₹5 lakh for constructing two new rooms per household and ₹3 lakh for renovating existing rooms. According to the backgrounder, projects costing ₹24.53 crore had been approved across eight States and Union Territories as on 29 September 2026.",
+          "The Union Budget 2025-26 created a separate category for homestays under the Pradhan Mantri MUDRA Yojana. The ministry's Guide to MUDRA Loans for Homestays, launched in September 2025, takes owners through eligibility, documentation and loan applications on the Jan Samarth Portal.",
+          "State schemes add their own terms. The backgrounder says Madhya Pradesh's Gram Stay scheme, revised in 2026, covers homestays set up by registered cooperative societies or self-help groups, \"with one-time support for marketing and incentives on reaching minimum occupancy.\" Delhi gives registered B&B establishments residential utility and tax rates."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Under the Dharti Aaba Janjatiya Gram Utkarsh Abhiyan, launched in 2025-26 as a sub-scheme of Swadesh Darshan, the government is targeting 1,000 tribal homestays. The scheme provides up to ₹5 lakh for constructing two new rooms per household and ₹3 lakh for renovating existing rooms. According to the backgrounder, projects costing ₹24.53 crore had been approved across eight States and Union Territories as on 29 September 2026."
+          },
+          {
+            "type": "paragraph",
+            "text": "The Union Budget 2025-26 created a separate category for homestays under the Pradhan Mantri MUDRA Yojana. The ministry's Guide to MUDRA Loans for Homestays, launched in September 2025, takes owners through eligibility, documentation and loan applications on the Jan Samarth Portal."
+          },
+          {
+            "type": "paragraph",
+            "text": "State schemes add their own terms. The backgrounder says Madhya Pradesh's Gram Stay scheme, revised in 2026, covers homestays set up by registered cooperative societies or self-help groups, \"with one-time support for marketing and incentives on reaching minimum occupancy.\" Delhi gives registered B&B establishments residential utility and tax rates."
+          }
+        ],
+        "title": "What the backgrounder puts on the table"
+      },
+      {
+        "paragraphs": [
+          "An incentive paid on reaching minimum occupancy needs proof of occupancy, which means a dated record of who stayed and for how many nights. A MUDRA application is built around documentation, and the documents a homestay can produce most easily are the ones it generates itself: bills, bookings and payments received. Delhi's utility and tax rates apply to registered establishments, so they start with a registration the owner can keep current.",
+          "The operating rules carry their own records. NITI Aayog's 2025 report, Rethinking Homestays: Navigating Policy Pathways, sets out the compliances states require once a homestay is running. Uttarakhand, Uttar Pradesh, Kerala and Goa each list a register entry for visitors and Form C for foreign tourists. Goa adds a numbered bill book. These are standing duties for a registered property, and they are far easier to keep from the first guest than to rebuild in the week before an inspection or a renewal."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "An incentive paid on reaching minimum occupancy needs proof of occupancy, which means a dated record of who stayed and for how many nights. A MUDRA application is built around documentation, and the documents a homestay can produce most easily are the ones it generates itself: bills, bookings and payments received. Delhi's utility and tax rates apply to registered establishments, so they start with a registration the owner can keep current."
+          },
+          {
+            "type": "paragraph",
+            "text": "The operating rules carry their own records. NITI Aayog's 2025 report, Rethinking Homestays: Navigating Policy Pathways, sets out the compliances states require once a homestay is running. Uttarakhand, Uttar Pradesh, Kerala and Goa each list a register entry for visitors and Form C for foreign tourists. Goa adds a numbered bill book. These are standing duties for a registered property, and they are far easier to keep from the first guest than to rebuild in the week before an inspection or a renewal."
+          }
+        ],
+        "title": "The money follows the paperwork"
+      },
+      {
+        "paragraphs": [
+          "The best objection comes from owners and from the same NITI Aayog report. A family running two rooms has little spare time, and the report says the system already weighs on them: \"Disparities in regulatory requirements to officially register and operate a homestay and a lack of clarity regarding these requirements between various stakeholder groups present a significant hurdle to the sector's growth.\" On that reading, telling owners to keep better records adds to a load the states made too heavy, and the fix belongs with regulators.",
+          "I agree that the fix for registration sits with the states, and the report's stated aim is a framework that states can adopt to harmonise their rules. An owner cannot wait for that. The parts of the process an owner controls are the visitor register, the bills and the booking list, and those are the parts every scheme above leans on. Keeping them well makes the existing duties cheaper to meet, because the evidence for a loan, a renewal or an occupancy incentive is already there when someone asks for it."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The best objection comes from owners and from the same NITI Aayog report. A family running two rooms has little spare time, and the report says the system already weighs on them: \"Disparities in regulatory requirements to officially register and operate a homestay and a lack of clarity regarding these requirements between various stakeholder groups present a significant hurdle to the sector's growth.\" On that reading, telling owners to keep better records adds to a load the states made too heavy, and the fix belongs with regulators."
+          },
+          {
+            "type": "paragraph",
+            "text": "I agree that the fix for registration sits with the states, and the report's stated aim is a framework that states can adopt to harmonise their rules. An owner cannot wait for that. The parts of the process an owner controls are the visitor register, the bills and the booking list, and those are the parts every scheme above leans on. Keeping them well makes the existing duties cheaper to meet, because the evidence for a loan, a renewal or an occupancy incentive is already there when someone asks for it."
+          }
+        ],
+        "title": "The strongest case against"
+      },
+      {
+        "paragraphs": [
+          "For a small property the standard is modest. Keep one list of every booking with the guest's name, the dates, the number of guests, the site or person the booking came through, and the amount agreed. Issue one numbered bill for every stay and match it to that list. Keep the visitor register the way your state asks and file Form C for foreign guests. Total the nights sold at the end of each month, so an occupancy figure can come from the property's own books when a scheme asks for one.",
+          "Owners who sell through more than one booking site, which I have argued for in this column, need the single list most, because each site holds only its own bookings. The same list is what makes a repeat guest list possible, and it is the base for pricing busy dates by a written rule."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For a small property the standard is modest. Keep one list of every booking with the guest's name, the dates, the number of guests, the site or person the booking came through, and the amount agreed. Issue one numbered bill for every stay and match it to that list. Keep the visitor register the way your state asks and file Form C for foreign guests. Total the nights sold at the end of each month, so an occupancy figure can come from the property's own books when a scheme asks for one."
+          },
+          {
+            "type": "paragraph",
+            "text": "Owners who sell through more than one booking site, which I have argued for in this column, need the single list most, because each site holds only its own bookings. The same list is what makes a repeat guest list possible, and it is the base for pricing busy dates by a written rule."
+          }
+        ],
+        "title": "What a usable record looks like"
+      },
+      {
+        "paragraphs": [
+          "Some of the rooms funded under the tribal homestay scheme will be new homestays, run by people hosting for the first time. The ministry's Paryatan Mitra and Paryatan Didi initiative, which trains women and youth for work that includes homestay operations, had trained around 4,382 candidates by March 2026, according to the backgrounder. A first-time host forms habits in the first season. A booking list and a bill book started on the first night cost a few minutes a day. Started on the day a loan officer or a tourism department asks for them, they cost weeks of rebuilding from phone messages.",
+          "So my advice to any owner applying under these schemes is to open the booking list and the numbered bill book before filling in the application form.",
+          "Source: Ministry of Tourism, Rural Tourism in India backgrounder (Press Information Bureau, 29 November 2026); NITI Aayog, Rethinking Homestays: Navigating Policy Pathways (2025)",
+          "This column first appeared on HospitalityTech Edition: https://hospitalitytechedition.com/opinion/homestay-owners-need-records-before-subsidies/"
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Some of the rooms funded under the tribal homestay scheme will be new homestays, run by people hosting for the first time. The ministry's Paryatan Mitra and Paryatan Didi initiative, which trains women and youth for work that includes homestay operations, had trained around 4,382 candidates by March 2026, according to the backgrounder. A first-time host forms habits in the first season. A booking list and a bill book started on the first night cost a few minutes a day. Started on the day a loan officer or a tourism department asks for them, they cost weeks of rebuilding from phone messages."
+          },
+          {
+            "type": "paragraph",
+            "text": "So my advice to any owner applying under these schemes is to open the booking list and the numbered bill book before filling in the application form."
+          },
+          {
+            "type": "paragraph",
+            "text": "Source: Ministry of Tourism, Rural Tourism in India backgrounder (Press Information Bureau, 29 November 2026); NITI Aayog, Rethinking Homestays: Navigating Policy Pathways (2025)"
+          },
+          {
+            "type": "paragraph",
+            "text": "This column first appeared on HospitalityTech Edition: https://hospitalitytechedition.com/opinion/homestay-owners-need-records-before-subsidies/"
+          }
+        ],
+        "title": "Why this matters this winter"
+      }
+    ],
+    "title": "Homestay Owners Need Records Before They Need Subsidies",
+    "date": "2 December 2026"
+  },
+  {
+    "readTime": "5 min read",
+    "summary": "Hotel rates in India rose faster than occupancy last quarter. Small properties should set busy-date prices months ahead, from their own booking records.",
+    "category": "Distribution",
+    "slug": "small-properties-should-price-busy-dates-by-written-rule",
+    "sourceUrl": "https://hospitalitytechedition.com/opinion/small-properties-should-price-busy-dates-by-written-rule/",
+    "sections": [
+      {
+        "paragraphs": [
+          "By Sanket Modi, Managing Director, Simplified Management.",
+          "India's listed hotel companies filed their July to September results this month, and the figures on price point one way. In its investor presentation filed with the stock exchanges on 21 November, EIH Associated Hotels cites HVS Anarock data showing industry occupancy up 1 to 3% on a year earlier, while the average room rate rose 8 to 10% to between ₹8,300 and ₹8,500 a night. The company's management adds: \"We continue to observe year-on-year increase in average rates across all regions.\"",
+          "Apeejay Surrendra Park Hotels reported 94% occupancy for the same quarter in its presentation filed on 17 November. Its managing director, Vijay Dewan, said: \"In Q2 FY27, we have delivered double-digit operating EBITDA growth of 11 % supported by 94% occupancy, among the highest in India, and with continued leadership in RevPAR in the upper-upscale segment.\"",
+          "These are large hotels in big cities, and I would not carry their numbers over to a six room homestay in Coorg or a villa in Goa. The method carries over. The groups that are lifting their rates decide prices by date, from their own data, well before a guest calls.",
+          "My view is that every small property should do the same at its own scale: write down its prices for busy dates months ahead, set them from its own booking history, and use the same price everywhere it sells."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "By Sanket Modi, Managing Director, Simplified Management."
+          },
+          {
+            "type": "paragraph",
+            "text": "India's listed hotel companies filed their July to September results this month, and the figures on price point one way. In its investor presentation filed with the stock exchanges on 21 November, EIH Associated Hotels cites HVS Anarock data showing industry occupancy up 1 to 3% on a year earlier, while the average room rate rose 8 to 10% to between ₹8,300 and ₹8,500 a night. The company's management adds: \"We continue to observe year-on-year increase in average rates across all regions.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Apeejay Surrendra Park Hotels reported 94% occupancy for the same quarter in its presentation filed on 17 November. Its managing director, Vijay Dewan, said: \"In Q2 FY27, we have delivered double-digit operating EBITDA growth of 11 % supported by 94% occupancy, among the highest in India, and with continued leadership in RevPAR in the upper-upscale segment.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "These are large hotels in big cities, and I would not carry their numbers over to a six room homestay in Coorg or a villa in Goa. The method carries over. The groups that are lifting their rates decide prices by date, from their own data, well before a guest calls."
+          },
+          {
+            "type": "paragraph",
+            "text": "My view is that every small property should do the same at its own scale: write down its prices for busy dates months ahead, set them from its own booking history, and use the same price everywhere it sells."
+          }
+        ],
+        "title": ""
+      },
+      {
+        "paragraphs": [
+          "The strongest argument against this deserves a fair hearing. A small property lives on goodwill. A family that comes back every December remembers what it paid last year, and a sharp rise on a festival weekend can read as greed. A guest who sees one rate on a booking site and hears another on the phone stops trusting both. The homestay down the road may hold its rate and take the booking.",
+          "I agree that guests remember prices, and that is the reason to plan them. A rise that is set in advance, applied the same way on every channel and limited to the dates where demand is clear is easy to explain. A loyal family can be given last year's rate as a written rule of its own. The price that damages trust is the one invented on the spot, when the owner hears that a wedding is in town and quotes whatever feels right that morning.",
+          "Guests and regulators are also asking for prices that hold up. This site reported that UK pricing rules put hotel resort fees and restaurant charges in the total price, and a RateGain audit found that 57% of the European luxury hotels it checked hide the total price on their own sites. Those rules apply in Britain and Europe, and India has its own. Both point toward one full price, shown early."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The strongest argument against this deserves a fair hearing. A small property lives on goodwill. A family that comes back every December remembers what it paid last year, and a sharp rise on a festival weekend can read as greed. A guest who sees one rate on a booking site and hears another on the phone stops trusting both. The homestay down the road may hold its rate and take the booking."
+          },
+          {
+            "type": "paragraph",
+            "text": "I agree that guests remember prices, and that is the reason to plan them. A rise that is set in advance, applied the same way on every channel and limited to the dates where demand is clear is easy to explain. A loyal family can be given last year's rate as a written rule of its own. The price that damages trust is the one invented on the spot, when the owner hears that a wedding is in town and quotes whatever feels right that morning."
+          },
+          {
+            "type": "paragraph",
+            "text": "Guests and regulators are also asking for prices that hold up. This site reported that UK pricing rules put hotel resort fees and restaurant charges in the total price, and a RateGain audit found that 57% of the European luxury hotels it checked hide the total price on their own sites. Those rules apply in Britain and Europe, and India has its own. Both point toward one full price, shown early."
+          }
+        ],
+        "title": "The case for keeping one price"
+      },
+      {
+        "paragraphs": [
+          "Large chains buy software for this. This site reported that B&B Hotels selected Duetto for revenue management across more than 930 hotels. A property with six rooms can start with a notebook or a spreadsheet and an hour a week."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Large chains buy software for this. This site reported that B&B Hotels selected Duetto for revenue management across more than 930 hotels. A property with six rooms can start with a notebook or a spreadsheet and an hour a week."
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Mark the dates that matter for your town: long weekends, the run from Diwali to New Year, local festivals, school holidays in the cities your guests come from, and the wedding dates families in your area have fixed.",
+              "Look at last year's bookings for those dates. Note how early each one filled and at what price.",
+              "Set three or four rate levels, such as a quiet weekday, a weekend, a peak date and an event date, and write down which dates get which level.",
+              "Set a floor for quiet weekdays: the lowest rate you will accept, so a slow Tuesday does not push the price below your costs.",
+              "Load the same rates on every booking site and on the list your caretaker quotes from, with taxes included in the price you show.",
+              "Review the plan once a week. Move a date up a level only when bookings for it are coming in faster than they did last year."
+            ]
+          }
+        ],
+        "title": "What a written price plan looks like"
+      },
+      {
+        "paragraphs": [
+          "EIH Associated Hotels' management expects demand to stay strong through FY27, supported by meetings and events travel and an expected revival in foreign tourists. The same presentation notes that domestic air traffic fell about 6% on a year earlier in the quarter, citing DGCA data, which it puts down to rising aviation fuel prices, capacity limits and regional pressures.",
+          "I read that as a reason for properties within driving distance of the big cities to watch their own enquiries closely this winter. A family that skips a flight may still take a long weekend by road. A property with its prices already written down can answer each enquiry in a minute, at a rate it chose with a clear head.",
+          "If I ran a small property this week, I would open the calendar for December to February, mark every date that sold out last year, and write a rate next to each one before the first wedding enquiry of the season comes in.",
+          "Source: EIH Associated Hotels, Q2 FY27 investor presentation (BSE filing, 21 November 2026); Apeejay Surrendra Park Hotels, Q2 FY27 investor presentation (17 November 2026)",
+          "This column first appeared on HospitalityTech Edition: https://hospitalitytechedition.com/opinion/small-properties-should-price-busy-dates-by-written-rule/"
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "EIH Associated Hotels' management expects demand to stay strong through FY27, supported by meetings and events travel and an expected revival in foreign tourists. The same presentation notes that domestic air traffic fell about 6% on a year earlier in the quarter, citing DGCA data, which it puts down to rising aviation fuel prices, capacity limits and regional pressures."
+          },
+          {
+            "type": "paragraph",
+            "text": "I read that as a reason for properties within driving distance of the big cities to watch their own enquiries closely this winter. A family that skips a flight may still take a long weekend by road. A property with its prices already written down can answer each enquiry in a minute, at a rate it chose with a clear head."
+          },
+          {
+            "type": "paragraph",
+            "text": "If I ran a small property this week, I would open the calendar for December to February, mark every date that sold out last year, and write a rate next to each one before the first wedding enquiry of the season comes in."
+          },
+          {
+            "type": "paragraph",
+            "text": "Source: EIH Associated Hotels, Q2 FY27 investor presentation (BSE filing, 21 November 2026); Apeejay Surrendra Park Hotels, Q2 FY27 investor presentation (17 November 2026)"
+          },
+          {
+            "type": "paragraph",
+            "text": "This column first appeared on HospitalityTech Edition: https://hospitalitytechedition.com/opinion/small-properties-should-price-busy-dates-by-written-rule/"
+          }
+        ],
+        "title": "Why this season"
+      }
+    ],
+    "title": "Small Properties Should Price Busy Dates by Written Rule",
+    "date": "25 November 2026"
+  },
+  {
+    "readTime": "4 min read",
+    "summary": "EaseMyTrip reports a repeat booking rate above 90%. Sanket Modi says small hotels and homestays should earn the second stay from their own guest records.",
+    "category": "Distribution",
+    "slug": "small-properties-need-their-own-repeat-guest-list",
+    "sourceUrl": "https://hospitalitytechedition.com/opinion/small-properties-need-their-own-repeat-guest-list/",
+    "sections": [
+      {
+        "paragraphs": [
+          "By Sanket Modi, Managing Director, Simplified Management.",
+          "EaseMyTrip's results for the July to September quarter, filed with the stock exchanges on 14 November, put a number on something small property owners in India see every season. The company says hotel segment bookings rose to 7.9 lakh from 4.2 lakh a year earlier, growth of 87.5%, and that Hotels and Packages revenue rose 188.8% to ₹92 crore.",
+          "The line I keep returning to comes from the company's co-founder and chief executive, Rikant Pittie: \"With a customer repeat booking rate exceeding 90%, we have an established base of loyal customers.\"",
+          "That is a strong position for a travel platform. It also tells hotel and homestay owners where a returning guest's habit sits today. If a family that stays in a Shimla cottage this December wants to come back next year, the natural place for them to start is the app they used the first time.",
+          "My view is that every small property should keep its own list of past guests and earn a share of their next stay directly, within the rules of the sites it sells on."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "By Sanket Modi, Managing Director, Simplified Management."
+          },
+          {
+            "type": "paragraph",
+            "text": "EaseMyTrip's results for the July to September quarter, filed with the stock exchanges on 14 November, put a number on something small property owners in India see every season. The company says hotel segment bookings rose to 7.9 lakh from 4.2 lakh a year earlier, growth of 87.5%, and that Hotels and Packages revenue rose 188.8% to ₹92 crore."
+          },
+          {
+            "type": "paragraph",
+            "text": "The line I keep returning to comes from the company's co-founder and chief executive, Rikant Pittie: \"With a customer repeat booking rate exceeding 90%, we have an established base of loyal customers.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "That is a strong position for a travel platform. It also tells hotel and homestay owners where a returning guest's habit sits today. If a family that stays in a Shimla cottage this December wants to come back next year, the natural place for them to start is the app they used the first time."
+          },
+          {
+            "type": "paragraph",
+            "text": "My view is that every small property should keep its own list of past guests and earn a share of their next stay directly, within the rules of the sites it sells on."
+          }
+        ],
+        "title": ""
+      },
+      {
+        "paragraphs": [
+          "The strongest argument against this is a fair one. The booking site found the guest, paid for the marketing and handled the payment. An owner with four rooms and two staff has no time for email campaigns, and a property that pushes guests off a platform can break its contract and lose its place in search results.",
+          "I agree with most of that. Booking sites are how strangers find a small property, and I would never ask an owner to drop one or to steer a guest away in the middle of a booking. Read each site's terms on guest contact before you do anything with guest details, and follow them.",
+          "The argument runs out at the second stay. That booking comes from the stay itself, from the room, the breakfast and the caretaker who arranged a cab at five in the morning. The property earned that guest's trust, and it should keep a record of it."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The strongest argument against this is a fair one. The booking site found the guest, paid for the marketing and handled the payment. An owner with four rooms and two staff has no time for email campaigns, and a property that pushes guests off a platform can break its contract and lose its place in search results."
+          },
+          {
+            "type": "paragraph",
+            "text": "I agree with most of that. Booking sites are how strangers find a small property, and I would never ask an owner to drop one or to steer a guest away in the middle of a booking. Read each site's terms on guest contact before you do anything with guest details, and follow them."
+          },
+          {
+            "type": "paragraph",
+            "text": "The argument runs out at the second stay. That booking comes from the stay itself, from the room, the breakfast and the caretaker who arranged a cab at five in the morning. The property earned that guest's trust, and it should keep a record of it."
+          }
+        ],
+        "title": "The case for leaving it to the platforms"
+      },
+      {
+        "paragraphs": [
+          "That record is also getting thinner. This site reported in October that Booking.com stops sending guest phone numbers to hotel systems, according to Mews and Smoobu, which leaves an owner with no number for pre-arrival messages on those bookings. Asking the guest at check-in, with their consent, is the simplest way to keep that number.",
+          "Some guests already prefer to book with the property itself. A TravelBoom survey of 500 leisure travellers, fielded in October, found that OTA share of leisure bookings fell to 32.8% while hotel websites held at 18%. The survey was not run in India, and I would not carry its figures over. They do show that a steady share of travellers will book on a hotel's own site when one is there."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "That record is also getting thinner. This site reported in October that Booking.com stops sending guest phone numbers to hotel systems, according to Mews and Smoobu, which leaves an owner with no number for pre-arrival messages on those bookings. Asking the guest at check-in, with their consent, is the simplest way to keep that number."
+          },
+          {
+            "type": "paragraph",
+            "text": "Some guests already prefer to book with the property itself. A TravelBoom survey of 500 leisure travellers, fielded in October, found that OTA share of leisure bookings fell to 32.8% while hotel websites held at 18%. The survey was not run in India, and I would not carry its figures over. They do show that a steady share of travellers will book on a hotel's own site when one is there."
+          }
+        ],
+        "title": "Guest details are getting harder to keep"
+      },
+      {
+        "paragraphs": [
+          "A small team can build one by writing down the same few details the same way for every stay."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A small team can build one by writing down the same few details the same way for every stay."
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "At check-in, ask for a phone number and email address, and ask whether the guest is happy to hear from you about future stays. Write down the answer.",
+              "Note why they came: a wedding in town, a school holiday, a work trip, a temple visit. The reason tells you when they are likely to travel again.",
+              "Note which site they booked on and what they paid, so you can compare the cost of a direct booking with the commission on the same stay.",
+              "Reply to their review, good or bad. Shiji's benchmark found that hotels reply to reviews in 3.1 days across the hotels it tracked, and a small property can match that pace."
+            ]
+          }
+        ],
+        "title": "What a repeat guest list looks like at a small property"
+      },
+      {
+        "paragraphs": [
+          "A returning guest who books directly saves the owner the commission on that stay. For a property that fills its busy weekends through booking sites, that saving on even a handful of repeat stays a year adds up, and it comes from guests who already know the place.",
+          "The second gain matters more to me. An owner with a list of past guests can fill a quiet weekday in the monsoon with a message to the families who came last year and said yes to hearing from them.",
+          "If I ran a small property, I would start with the December bookings already in the calendar. Ask each of those guests for a number and their permission at check-in, note why they came, and send them one message with a direct booking link before the same season next year.",
+          "Source: EaseMyTrip, Q2 FY27 media release (BSE filing, 14 November 2026)",
+          "This column first appeared on HospitalityTech Edition: https://hospitalitytechedition.com/opinion/small-properties-need-their-own-repeat-guest-list/"
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A returning guest who books directly saves the owner the commission on that stay. For a property that fills its busy weekends through booking sites, that saving on even a handful of repeat stays a year adds up, and it comes from guests who already know the place."
+          },
+          {
+            "type": "paragraph",
+            "text": "The second gain matters more to me. An owner with a list of past guests can fill a quiet weekday in the monsoon with a message to the families who came last year and said yes to hearing from them."
+          },
+          {
+            "type": "paragraph",
+            "text": "If I ran a small property, I would start with the December bookings already in the calendar. Ask each of those guests for a number and their permission at check-in, note why they came, and send them one message with a direct booking link before the same season next year."
+          },
+          {
+            "type": "paragraph",
+            "text": "Source: EaseMyTrip, Q2 FY27 media release (BSE filing, 14 November 2026)"
+          },
+          {
+            "type": "paragraph",
+            "text": "This column first appeared on HospitalityTech Edition: https://hospitalitytechedition.com/opinion/small-properties-need-their-own-repeat-guest-list/"
+          }
+        ],
+        "title": "Where the money is"
+      }
+    ],
+    "title": "Small Properties Need Their Own Repeat Guest List",
+    "date": "18 November 2026"
+  },
+  {
+    "readTime": "4 min read",
+    "summary": "Nights booked by Indian travellers on Airbnb grew over 60% in Q3. Small owners should list on more sites and set up their records first.",
+    "category": "Distribution",
+    "slug": "airbnb-india-growth-case-for-selling-on-more-sites",
+    "sourceUrl": "https://hospitalitytechedition.com/opinion/airbnb-india-growth-case-for-selling-on-more-sites/",
+    "sections": [
+      {
+        "paragraphs": [
+          "By Sanket Modi, Managing Director, Simplified Management.",
+          "Airbnb's third-quarter shareholder letter carries one line that every homestay, villa and small hotel owner in India should read twice. Nights booked by guests from India grew by more than 60% on the platform, and the number of first-time bookers from India rose by more than 80%.",
+          "Airbnb calls it \"the second consecutive quarter of acceleration\" for India, which tells me this is a trend and more than a festival-season spike.",
+          "\"Origin\" matters here. These are Indian travellers, wherever they stay. That is the guest an owner in Lonavala, Coorg or Goa depends on for long weekends and school holidays, and that guest is now learning to book homes on a global platform at a fast clip.",
+          "My view is that owners should read this as a reason to sell on more booking sites, and to get their own records in order before they do."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "By Sanket Modi, Managing Director, Simplified Management."
+          },
+          {
+            "type": "paragraph",
+            "text": "Airbnb's third-quarter shareholder letter carries one line that every homestay, villa and small hotel owner in India should read twice. Nights booked by guests from India grew by more than 60% on the platform, and the number of first-time bookers from India rose by more than 80%."
+          },
+          {
+            "type": "paragraph",
+            "text": "Airbnb calls it \"the second consecutive quarter of acceleration\" for India, which tells me this is a trend and more than a festival-season spike."
+          },
+          {
+            "type": "paragraph",
+            "text": "\"Origin\" matters here. These are Indian travellers, wherever they stay. That is the guest an owner in Lonavala, Coorg or Goa depends on for long weekends and school holidays, and that guest is now learning to book homes on a global platform at a fast clip."
+          },
+          {
+            "type": "paragraph",
+            "text": "My view is that owners should read this as a reason to sell on more booking sites, and to get their own records in order before they do."
+          }
+        ],
+        "title": ""
+      },
+      {
+        "paragraphs": [
+          "The strongest argument for staying on a single booking site is simplicity. One calendar, one payout, one set of reviews and one support desk. An owner with three rooms and no staff has a fair point when they say a second site means a second chance of selling the same night twice.",
+          "I take that seriously, because a clash costs real money. A cancelled guest leaves a bad review, the site may charge a penalty, and the owner spends the weekend on the phone.",
+          "Avoiding that risk has its own price. A property that lives on one site lives on that site's ranking rules, its commission and its view of which guests to show the listing to. When the site changes any of those, the owner finds out from an empty calendar."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The strongest argument for staying on a single booking site is simplicity. One calendar, one payout, one set of reviews and one support desk. An owner with three rooms and no staff has a fair point when they say a second site means a second chance of selling the same night twice."
+          },
+          {
+            "type": "paragraph",
+            "text": "I take that seriously, because a clash costs real money. A cancelled guest leaves a bad review, the site may charge a penalty, and the owner spends the weekend on the phone."
+          },
+          {
+            "type": "paragraph",
+            "text": "Avoiding that risk has its own price. A property that lives on one site lives on that site's ranking rules, its commission and its view of which guests to show the listing to. When the site changes any of those, the owner finds out from an empty calendar."
+          }
+        ],
+        "title": "Why one site feels safe"
+      },
+      {
+        "paragraphs": [
+          "The Indian traveller in Airbnb's numbers does not book in one place. The same family that finds a villa on Airbnb this year may book a hotel on Booking.com or MakeMyTrip next year and a homestay through Instagram the year after. The same letter shows the pull running the other way as well. Airbnb says about 35% of guests whose first Airbnb booking is a hotel return to book a home.",
+          "Platforms are building to keep those guests inside their own apps. Booking Holdings has announced a planned $100M investment in Vayo, its new travel agent product, and loyalty programmes are adding rental homes, as Wyndham Rewards did with Homes & Havens. Each of these moves widens the shop window and raises the stakes for any property that is missing from it."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The Indian traveller in Airbnb's numbers does not book in one place. The same family that finds a villa on Airbnb this year may book a hotel on Booking.com or MakeMyTrip next year and a homestay through Instagram the year after. The same letter shows the pull running the other way as well. Airbnb says about 35% of guests whose first Airbnb booking is a hotel return to book a home."
+          },
+          {
+            "type": "paragraph",
+            "text": "Platforms are building to keep those guests inside their own apps. Booking Holdings has announced a planned $100M investment in Vayo, its new travel agent product, and loyalty programmes are adding rental homes, as Wyndham Rewards did with Homes & Havens. Each of these moves widens the shop window and raises the stakes for any property that is missing from it."
+          }
+        ],
+        "title": "The guest is already shopping around"
+      },
+      {
+        "paragraphs": [
+          "Small owners get stuck at this step. Adding a site is easy. Running three sites from three apps, a notebook and a WhatsApp group is where the money leaks out.",
+          "For Indian owners the trouble tends to show up in four places.",
+          "Each of these is a record-keeping problem, and each gets worse with every site an owner adds."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Small owners get stuck at this step. Adding a site is easy. Running three sites from three apps, a notebook and a WhatsApp group is where the money leaks out."
+          },
+          {
+            "type": "paragraph",
+            "text": "For Indian owners the trouble tends to show up in four places."
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "A calendar that is updated by hand, late at night, after a booking has already come in elsewhere.",
+              "Payouts that arrive on different days from different sites, with commissions deducted in different ways.",
+              "Co-owners, often family members, who each want to know what their share of the month was.",
+              "Guest records that cannot support a GST invoice when a corporate guest asks for one."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Each of these is a record-keeping problem, and each gets worse with every site an owner adds."
+          }
+        ],
+        "title": "More sites means more paperwork"
+      },
+      {
+        "paragraphs": [
+          "If I owned a small property and read Airbnb's India numbers, I would do three things before the December holidays.",
+          "First, list on at least one global site and one Indian site, so the property is visible to the traveller who shops on either.",
+          "Second, keep one master calendar that every booking is checked against, and decide in advance who on the team settles a clash and how fast.",
+          "Third, write down how money is split. Commission by site, cleaning and staff costs, and each owner's share should come out of the same record every month, so nobody argues over a spreadsheet in January.",
+          "Indian guests are booking homes in larger numbers, and the platforms are competing for them. Owners who meet those guests on more than one site, with their records ready for it, will keep more of that demand.",
+          "Source: Airbnb, Q3 2026 shareholder letter (SEC Form 8-K, Exhibit 99.1)",
+          "This column first appeared on HospitalityTech Edition: https://hospitalitytechedition.com/opinion/airbnb-india-growth-case-for-selling-on-more-sites/"
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If I owned a small property and read Airbnb's India numbers, I would do three things before the December holidays."
+          },
+          {
+            "type": "paragraph",
+            "text": "First, list on at least one global site and one Indian site, so the property is visible to the traveller who shops on either."
+          },
+          {
+            "type": "paragraph",
+            "text": "Second, keep one master calendar that every booking is checked against, and decide in advance who on the team settles a clash and how fast."
+          },
+          {
+            "type": "paragraph",
+            "text": "Third, write down how money is split. Commission by site, cleaning and staff costs, and each owner's share should come out of the same record every month, so nobody argues over a spreadsheet in January."
+          },
+          {
+            "type": "paragraph",
+            "text": "Indian guests are booking homes in larger numbers, and the platforms are competing for them. Owners who meet those guests on more than one site, with their records ready for it, will keep more of that demand."
+          },
+          {
+            "type": "paragraph",
+            "text": "Source: Airbnb, Q3 2026 shareholder letter (SEC Form 8-K, Exhibit 99.1)"
+          },
+          {
+            "type": "paragraph",
+            "text": "This column first appeared on HospitalityTech Edition: https://hospitalitytechedition.com/opinion/airbnb-india-growth-case-for-selling-on-more-sites/"
+          }
+        ],
+        "title": "What I would do this quarter"
+      }
+    ],
+    "title": "Airbnb's India Growth Makes the Case for Selling on More Sites",
+    "date": "7 November 2026"
+  },
+  {
     "readTime": "4 min read",
     "summary": "A good owner report answers the questions an owner is actually going to ask, before they ask them. Here is what belongs in one.",
     "category": "Operations",
