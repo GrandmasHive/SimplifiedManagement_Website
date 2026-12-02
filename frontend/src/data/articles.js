@@ -2,6 +2,134 @@
 export const articles = [
   {
     "readTime": "5 min read",
+    "summary": "New central and state homestay support asks owners to prove occupancy and compliance on paper. Sanket Modi says start the records first.",
+    "category": "Operations",
+    "slug": "homestay-owners-need-records-before-subsidies",
+    "sourceUrl": "https://hospitalitytechedition.com/opinion/homestay-owners-need-records-before-subsidies/",
+    "sections": [
+      {
+        "paragraphs": [
+          "By Sanket Modi, Managing Director, Simplified Management.",
+          "On 29 November the Ministry of Tourism, through the Press Information Bureau, published a long backgrounder on rural tourism in India. For anyone running a homestay, the useful part is the support now on offer, and most of it asks the owner to prove something on paper. My position is that homestay owners should set up their guest and booking records before they apply for any of this money, and keep them the same way every day after."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "By Sanket Modi, Managing Director, Simplified Management."
+          },
+          {
+            "type": "paragraph",
+            "text": "On 29 November the Ministry of Tourism, through the Press Information Bureau, published a long backgrounder on rural tourism in India. For anyone running a homestay, the useful part is the support now on offer, and most of it asks the owner to prove something on paper. My position is that homestay owners should set up their guest and booking records before they apply for any of this money, and keep them the same way every day after."
+          }
+        ],
+        "title": ""
+      },
+      {
+        "paragraphs": [
+          "Under the Dharti Aaba Janjatiya Gram Utkarsh Abhiyan, launched in 2025-26 as a sub-scheme of Swadesh Darshan, the government is targeting 1,000 tribal homestays. The scheme provides up to ₹5 lakh for constructing two new rooms per household and ₹3 lakh for renovating existing rooms. According to the backgrounder, projects costing ₹24.53 crore had been approved across eight States and Union Territories as on 29 September 2026.",
+          "The Union Budget 2025-26 created a separate category for homestays under the Pradhan Mantri MUDRA Yojana. The ministry's Guide to MUDRA Loans for Homestays, launched in September 2025, takes owners through eligibility, documentation and loan applications on the Jan Samarth Portal.",
+          "State schemes add their own terms. The backgrounder says Madhya Pradesh's Gram Stay scheme, revised in 2026, covers homestays set up by registered cooperative societies or self-help groups, \"with one-time support for marketing and incentives on reaching minimum occupancy.\" Delhi gives registered B&B establishments residential utility and tax rates."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Under the Dharti Aaba Janjatiya Gram Utkarsh Abhiyan, launched in 2025-26 as a sub-scheme of Swadesh Darshan, the government is targeting 1,000 tribal homestays. The scheme provides up to ₹5 lakh for constructing two new rooms per household and ₹3 lakh for renovating existing rooms. According to the backgrounder, projects costing ₹24.53 crore had been approved across eight States and Union Territories as on 29 September 2026."
+          },
+          {
+            "type": "paragraph",
+            "text": "The Union Budget 2025-26 created a separate category for homestays under the Pradhan Mantri MUDRA Yojana. The ministry's Guide to MUDRA Loans for Homestays, launched in September 2025, takes owners through eligibility, documentation and loan applications on the Jan Samarth Portal."
+          },
+          {
+            "type": "paragraph",
+            "text": "State schemes add their own terms. The backgrounder says Madhya Pradesh's Gram Stay scheme, revised in 2026, covers homestays set up by registered cooperative societies or self-help groups, \"with one-time support for marketing and incentives on reaching minimum occupancy.\" Delhi gives registered B&B establishments residential utility and tax rates."
+          }
+        ],
+        "title": "What the backgrounder puts on the table"
+      },
+      {
+        "paragraphs": [
+          "An incentive paid on reaching minimum occupancy needs proof of occupancy, which means a dated record of who stayed and for how many nights. A MUDRA application is built around documentation, and the documents a homestay can produce most easily are the ones it generates itself: bills, bookings and payments received. Delhi's utility and tax rates apply to registered establishments, so they start with a registration the owner can keep current.",
+          "The operating rules carry their own records. NITI Aayog's 2025 report, Rethinking Homestays: Navigating Policy Pathways, sets out the compliances states require once a homestay is running. Uttarakhand, Uttar Pradesh, Kerala and Goa each list a register entry for visitors and Form C for foreign tourists. Goa adds a numbered bill book. These are standing duties for a registered property, and they are far easier to keep from the first guest than to rebuild in the week before an inspection or a renewal."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "An incentive paid on reaching minimum occupancy needs proof of occupancy, which means a dated record of who stayed and for how many nights. A MUDRA application is built around documentation, and the documents a homestay can produce most easily are the ones it generates itself: bills, bookings and payments received. Delhi's utility and tax rates apply to registered establishments, so they start with a registration the owner can keep current."
+          },
+          {
+            "type": "paragraph",
+            "text": "The operating rules carry their own records. NITI Aayog's 2025 report, Rethinking Homestays: Navigating Policy Pathways, sets out the compliances states require once a homestay is running. Uttarakhand, Uttar Pradesh, Kerala and Goa each list a register entry for visitors and Form C for foreign tourists. Goa adds a numbered bill book. These are standing duties for a registered property, and they are far easier to keep from the first guest than to rebuild in the week before an inspection or a renewal."
+          }
+        ],
+        "title": "The money follows the paperwork"
+      },
+      {
+        "paragraphs": [
+          "The best objection comes from owners and from the same NITI Aayog report. A family running two rooms has little spare time, and the report says the system already weighs on them: \"Disparities in regulatory requirements to officially register and operate a homestay and a lack of clarity regarding these requirements between various stakeholder groups present a significant hurdle to the sector's growth.\" On that reading, telling owners to keep better records adds to a load the states made too heavy, and the fix belongs with regulators.",
+          "I agree that the fix for registration sits with the states, and the report's stated aim is a framework that states can adopt to harmonise their rules. An owner cannot wait for that. The parts of the process an owner controls are the visitor register, the bills and the booking list, and those are the parts every scheme above leans on. Keeping them well makes the existing duties cheaper to meet, because the evidence for a loan, a renewal or an occupancy incentive is already there when someone asks for it."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The best objection comes from owners and from the same NITI Aayog report. A family running two rooms has little spare time, and the report says the system already weighs on them: \"Disparities in regulatory requirements to officially register and operate a homestay and a lack of clarity regarding these requirements between various stakeholder groups present a significant hurdle to the sector's growth.\" On that reading, telling owners to keep better records adds to a load the states made too heavy, and the fix belongs with regulators."
+          },
+          {
+            "type": "paragraph",
+            "text": "I agree that the fix for registration sits with the states, and the report's stated aim is a framework that states can adopt to harmonise their rules. An owner cannot wait for that. The parts of the process an owner controls are the visitor register, the bills and the booking list, and those are the parts every scheme above leans on. Keeping them well makes the existing duties cheaper to meet, because the evidence for a loan, a renewal or an occupancy incentive is already there when someone asks for it."
+          }
+        ],
+        "title": "The strongest case against"
+      },
+      {
+        "paragraphs": [
+          "For a small property the standard is modest. Keep one list of every booking with the guest's name, the dates, the number of guests, the site or person the booking came through, and the amount agreed. Issue one numbered bill for every stay and match it to that list. Keep the visitor register the way your state asks and file Form C for foreign guests. Total the nights sold at the end of each month, so an occupancy figure can come from the property's own books when a scheme asks for one.",
+          "Owners who sell through more than one booking site, which I have argued for in this column, need the single list most, because each site holds only its own bookings. The same list is what makes a repeat guest list possible, and it is the base for pricing busy dates by a written rule."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For a small property the standard is modest. Keep one list of every booking with the guest's name, the dates, the number of guests, the site or person the booking came through, and the amount agreed. Issue one numbered bill for every stay and match it to that list. Keep the visitor register the way your state asks and file Form C for foreign guests. Total the nights sold at the end of each month, so an occupancy figure can come from the property's own books when a scheme asks for one."
+          },
+          {
+            "type": "paragraph",
+            "text": "Owners who sell through more than one booking site, which I have argued for in this column, need the single list most, because each site holds only its own bookings. The same list is what makes a repeat guest list possible, and it is the base for pricing busy dates by a written rule."
+          }
+        ],
+        "title": "What a usable record looks like"
+      },
+      {
+        "paragraphs": [
+          "Some of the rooms funded under the tribal homestay scheme will be new homestays, run by people hosting for the first time. The ministry's Paryatan Mitra and Paryatan Didi initiative, which trains women and youth for work that includes homestay operations, had trained around 4,382 candidates by March 2026, according to the backgrounder. A first-time host forms habits in the first season. A booking list and a bill book started on the first night cost a few minutes a day. Started on the day a loan officer or a tourism department asks for them, they cost weeks of rebuilding from phone messages.",
+          "So my advice to any owner applying under these schemes is to open the booking list and the numbered bill book before filling in the application form.",
+          "Source: Ministry of Tourism, Rural Tourism in India backgrounder (Press Information Bureau, 29 November 2026); NITI Aayog, Rethinking Homestays: Navigating Policy Pathways (2025)",
+          "This column first appeared on HospitalityTech Edition: https://hospitalitytechedition.com/opinion/homestay-owners-need-records-before-subsidies/"
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Some of the rooms funded under the tribal homestay scheme will be new homestays, run by people hosting for the first time. The ministry's Paryatan Mitra and Paryatan Didi initiative, which trains women and youth for work that includes homestay operations, had trained around 4,382 candidates by March 2026, according to the backgrounder. A first-time host forms habits in the first season. A booking list and a bill book started on the first night cost a few minutes a day. Started on the day a loan officer or a tourism department asks for them, they cost weeks of rebuilding from phone messages."
+          },
+          {
+            "type": "paragraph",
+            "text": "So my advice to any owner applying under these schemes is to open the booking list and the numbered bill book before filling in the application form."
+          },
+          {
+            "type": "paragraph",
+            "text": "Source: Ministry of Tourism, Rural Tourism in India backgrounder (Press Information Bureau, 29 November 2026); NITI Aayog, Rethinking Homestays: Navigating Policy Pathways (2025)"
+          },
+          {
+            "type": "paragraph",
+            "text": "This column first appeared on HospitalityTech Edition: https://hospitalitytechedition.com/opinion/homestay-owners-need-records-before-subsidies/"
+          }
+        ],
+        "title": "Why this matters this winter"
+      }
+    ],
+    "title": "Homestay Owners Need Records Before They Need Subsidies",
+    "date": "2 December 2026"
+  },
+  {
+    "readTime": "5 min read",
     "summary": "Hotel rates in India rose faster than occupancy last quarter. Small properties should set busy-date prices months ahead, from their own booking records.",
     "category": "Distribution",
     "slug": "small-properties-should-price-busy-dates-by-written-rule",
