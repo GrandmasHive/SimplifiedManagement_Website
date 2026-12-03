@@ -44,9 +44,11 @@
   padding: 0;
   color: inherit;
   font: inherit;
+  font-size: 14px;
+  line-height: inherit;
+  margin-bottom: 10px;
   cursor: pointer;
   text-align: left;
-  opacity: 0.85;
 }
-.footer-cookie-link:hover { opacity: 1; text-decoration: underline; }
+.footer-cookie-link:hover { color: #fff; }
 @media (prefers-reduced-motion: reduce) { .whatsapp-float { transition: none; } }
