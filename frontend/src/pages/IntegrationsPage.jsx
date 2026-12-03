@@ -38,7 +38,7 @@ export default function IntegrationsPage() {
               <div className="integration-logo">
                 <img src={c.logo} alt={c.name} loading="lazy" />
               </div>
-              <h3>{c.name}</h3>
+              <h3><a href={`/integrations/${c.slug}`}>{c.name}</a></h3>
               <p>{c.description}</p>
               <a
                 className="quiet-link"

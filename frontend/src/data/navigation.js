@@ -42,8 +42,15 @@ export const pageMetadata = {
     "Contact",
     "Talk to Simplified Management in Pune about your property operations.",
   ],
+  "/thank-you": [
+    "Thank you",
+    "Thanks for getting in touch with Simplified Management.",
+  ],
   "/demo": [
     "Request Demo",
     "Request a personal Simplified Management walkthrough around your properties and priorities.",
   ],
 };
+
+// Pages that exist for visitors but stay out of search results and the sitemap.
+export const noindexRoutes = ["/thank-you"];

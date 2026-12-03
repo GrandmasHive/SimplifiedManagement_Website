@@ -26,6 +26,6 @@ export const pricingFaqs = [
   { question: "What counts as a listing?", answer: "One bookable unit. A whole villa booked as one unit is one listing. A guesthouse that sells 12 rooms separately is 12 listings. Channels are unlimited, and there are no per-booking fees." },
   { question: "Which plan is right for me?", answer: "If you own or manage villas, homestays, flats or Airbnb units, you're on the Owners plan and pay per listing. If you run one property with many rooms, you're on the Hotels plan and pay a platform fee plus a per-room rate." },
   { question: "Which channels do you connect to?", answer: "Airbnb, Booking.com, Agoda, Expedia, Vrbo, MakeMyTrip and Goibibo are supported today, with unlimited channels included on every plan." },
-  { question: "How does availability sync across channels?", answer: "When a booking comes in on any connected channel, your calendar updates everywhere else automatically, so you never risk a double-booking across platforms." },
+  { question: "How does availability sync across channels?", answer: "When a booking comes in on a connected channel, it lands on your master calendar and the dates update on your other channels. If two bookings clash, the calendar flags it for you to review." },
   { question: "Can I manage partners and split payouts?", answer: "Yes. You can give partner accounts visibility into their own properties and set up automatic split payouts, so everyone sees their share without manual calculations." },
 ];

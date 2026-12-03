@@ -4,3 +4,4 @@ frontend/node_modules/
 site.tar.gz
 *.log
 dist/
+frontend/dist-ssr

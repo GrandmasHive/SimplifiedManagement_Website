@@ -12,6 +12,6 @@ export const comparisonBenefits = [
 export const comparisonCapabilities = [
   ["link", "India OTA coverage", "Distribute and sync across India-focused OTAs like MakeMyTrip and Goibibo, alongside Airbnb, Booking.com, Agoda, Expedia, and Vrbo, from one dashboard."],
   ["wallet", "Partner payouts", "Allocate properties to partners and automatically split earnings and expenses per booking, with transparent statements for every co-owner."],
-  ["calendar", "Calendar sync", "Two-way availability sync keeps every channel aligned, so the same night is never double-sold."],
+  ["calendar", "Calendar sync", "Two-way availability sync keeps your channels aligned, and the calendar flags any clash for you to review."],
   ["phone", "Local support", "A team based in Viman Nagar, Pune, in your time zone, that understands the OTAs and payment flows you work with."],
 ];

@@ -11,8 +11,12 @@ import BlogPage, { ArticlePage } from "./pages/BlogPage";
 import ContactPage from "./pages/ContactPage";
 import DemoPage from "./pages/DemoPage";
 import NotFoundPage from "./pages/NotFoundPage";
+import ThankYouPage from "./pages/ThankYouPage";
+import CookieConsent from "./components/site/CookieConsent";
+import WhatsAppButton from "./components/site/WhatsAppButton";
 import { pageMetadata } from "./data/navigation";
 import { articles } from "./data/articles";
+import { currentPath } from "./serverPath";
 import { productRoutes, informationPages, legalPages } from "./data/footerPages";
 import { ProductDetailPage, InformationPage, LegalPage, RoiCalculatorPage, ResourcesPage, ComparePage, CompetitorComparisonPage } from "./pages/FooterPages";
 
@@ -25,6 +29,7 @@ const pages = {
   "/blog": BlogPage,
   "/contact": ContactPage,
   "/demo": DemoPage,
+  "/thank-you": ThankYouPage,
   "/roi-calculator": RoiCalculatorPage,
   "/resources": ResourcesPage,
   "/compare": ComparePage,
@@ -40,10 +45,10 @@ const subscribe = (notify) => {
     window.removeEventListener("site:navigate", notify);
   };
 };
-const snapshot = () => window.location.pathname.replace(/\/$/, "") || "/";
+const snapshot = currentPath;
 
 export default function App() {
-  const path = useSyncExternalStore(subscribe, snapshot, () => "/");
+  const path = useSyncExternalStore(subscribe, snapshot, currentPath);
   const article = path.startsWith("/blog/")
     ? articles.find((a) => path === `/blog/${a.slug}`)
     : null;
@@ -133,6 +138,8 @@ export default function App() {
         <Page key={path} path={path} />
       )}
       <Footer />
+      <WhatsAppButton />
+      <CookieConsent />
     </div>
   );
 }

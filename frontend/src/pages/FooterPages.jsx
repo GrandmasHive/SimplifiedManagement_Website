@@ -79,7 +79,7 @@ export function InformationPage({ path }) {
   return (
     <Page>
       <PageIntro label={page.label} title={page.title} description={page.description}>
-        <Button type="primary" href="/contact" className="button">Talk to our team</Button>
+        <Button type="primary" href={page.cta?.href || "/contact"} className="button">{page.cta?.label || "Talk to our team"}</Button>
       </PageIntro>
       <SectionAtmosphere variant="peach">
         <section className="section container">
