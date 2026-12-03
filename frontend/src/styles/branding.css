@@ -212,11 +212,10 @@
   }
 }
 @media (max-width: 540px) {
+  /* Brand rule: the wordmark is the logo everywhere; the boxed SM mark is for
+     favicons and profile pictures only. */
   .site-header .brand-full-logo {
-    display: none;
-  }
-  .site-header .brand-short-logo {
-    display: block;
+    width: min(200px, 56vw);
   }
   .brand--inverse .brand-full-logo {
     width: 235px;

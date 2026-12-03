@@ -1,3 +1,5 @@
+import { solutionPages, channelPages } from "./detailPages.js";
+
 export const productRoutes = {
   "/services/property-management-software": "properties",
   "/services/channel-manager": "channels",
@@ -33,6 +35,8 @@ export const informationPages = {
     note: "Discuss specific compliance, certification or data-residency requirements with the team to confirm the fit for your portfolio.",
   },
 };
+
+Object.assign(informationPages, solutionPages, channelPages);
 
 export const legalPages = {
   "/privacy": {
@@ -133,7 +137,7 @@ export const legalPages = {
 };
 
 export const footerPageMetadata = {
-  ...Object.fromEntries(Object.entries(informationPages).map(([path, page]) => [path, [page.label, page.description]])),
+  ...Object.fromEntries(Object.entries(informationPages).map(([path, page]) => [path, [page.metaTitle || page.label, page.description]])),
   ...Object.fromEntries(Object.entries(legalPages).map(([path, page]) => [path, [page.metadataTitle || page.label, page.description]])),
   "/services/property-management-software": ["Property Management Software", "Manage properties, reservations, guests and team tasks in one connected view."],
   "/services/channel-manager": ["Channel Manager", "Explore connected booking channels and a clearer availability workflow."],

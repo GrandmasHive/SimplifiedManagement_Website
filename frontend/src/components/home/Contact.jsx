@@ -1,11 +1,12 @@
 import { Button, Input, Select } from "antd";
-import { useRef, useState } from "react";
-
-const FORM_ENDPOINT = "https://formspree.io/f/maeolobz";
+import { useEffect, useRef, useState } from "react";
+import { submitLead, LEAD_CONFIRMED_KEY } from "../../lib/lead";
 
 export default function Contact({ mode = "demo" }) {
   const isContact = mode === "contact";
-  const params = new URLSearchParams(window.location.search);
+  const params = new URLSearchParams(
+    typeof window === "undefined" ? "" : window.location.search,
+  );
   const context = params.get("channel")
     ? `I'd like to discuss the ${params.get("channel")} connection.`
     : params.get("interest")
@@ -15,6 +16,10 @@ export default function Contact({ mode = "demo" }) {
   const [submitting, setSubmitting] = useState(false);
   const [portfolio, setPortfolio] = useState(undefined);
   const [interest, setInterest] = useState("The full platform");
+  const [message, setMessage] = useState("");
+  // Prefill from ?channel= or ?interest= after hydration, so the prerendered
+  // HTML and the first browser render match.
+  useEffect(() => { if (context) setMessage(context); }, [context]);
   const portfolioRef = useRef(null);
   async function handleSubmit(event) {
     event.preventDefault();
@@ -24,34 +29,31 @@ export default function Contact({ mode = "demo" }) {
       return;
     }
     const form = event.currentTarget;
-    const data = new FormData(form);
-    data.set(
-      "_subject",
-      isContact ? "Property management enquiry" : "Platform demo enquiry",
-    );
+    const data = Object.fromEntries(new FormData(form).entries());
     setSubmitting(true);
     setStatus("");
-    try {
-      const response = await fetch(FORM_ENDPOINT, {
-        method: "POST",
-        body: data,
-        headers: { Accept: "application/json" },
-      });
-      if (!response.ok) throw new Error("Request failed");
-      setStatus(
-        "Thank you — we've received your details and will be in touch shortly.",
-      );
-      form.reset();
-      setPortfolio(undefined);
-      setInterest("The full platform");
-    } catch (error) {
-      console.error("Contact form submission failed:", error);
-      setStatus(
-        "Something went wrong sending your enquiry. Please email us directly at info@simplifiedmanagement.in.",
-      );
-    } finally {
-      setSubmitting(false);
+    const ok = await submitLead({
+      ...data,
+      subject: isContact
+        ? `Website enquiry from ${data.name}`
+        : `Demo request from ${data.name}`,
+      from_name: "simplifiedmanagement.in",
+      form: isContact ? "contact" : "demo",
+      page: window.location.pathname,
+    });
+    if (ok) {
+      try {
+        sessionStorage.setItem(LEAD_CONFIRMED_KEY, "1");
+      } catch {
+        // Storage blocked: the thank-you page still shows, without a conversion.
+      }
+      window.location.assign("/thank-you");
+      return;
     }
+    setSubmitting(false);
+    setStatus(
+      "Your details did not send. Please try again, or WhatsApp or call us on +91 98240 04043.",
+    );
   }
   return (
     <section id="contact" className="contact-section">
@@ -152,7 +154,8 @@ export default function Contact({ mode = "demo" }) {
               id="demo-message"
               name="message"
               rows="3"
-              defaultValue={context}
+              value={message}
+              onChange={(event) => setMessage(event.target.value)}
               placeholder="Tell us what you want to simplify."
             />
           </label>

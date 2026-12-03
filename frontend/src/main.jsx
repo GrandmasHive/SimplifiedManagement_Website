@@ -1,5 +1,5 @@
 import React from "react";
-import { createRoot } from "react-dom/client";
+import { createRoot, hydrateRoot } from "react-dom/client";
 import App from "./App";
 import { ConfigProvider } from "antd";
 import { siteTheme } from "./theme";
@@ -15,11 +15,17 @@ import "./styles/feature-showcase.css";
 import "./styles/atmosphere.css";
 import "./styles/footer-pages.css";
 import "./styles/antd-overrides.css";
+import "./styles/site-extras.css";
 
-createRoot(document.getElementById("root")).render(
+const root = document.getElementById("root");
+const app = (
   <React.StrictMode>
     <ConfigProvider theme={siteTheme}>
       <App />
     </ConfigProvider>
-  </React.StrictMode>,
+  </React.StrictMode>
 );
+// Pages are prerendered at build time; hydrate them, or render from scratch
+// when a page has no prerendered HTML (the 404 page).
+if (root.hasChildNodes()) hydrateRoot(root, app);
+else createRoot(root).render(app);

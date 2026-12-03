@@ -1,0 +1,36 @@
+# Simplified Management
+
+> Simplified Management is property management software for villas, homestays, serviced apartments and hotels in India. Bookings from Airbnb, Booking.com, Agoda, Expedia, Vrbo, MakeMyTrip and Goibibo come into one calendar, booking clashes are flagged for review, and partner accounts show each owner their share. Based in Viman Nagar, Pune, India.
+
+## What it does
+- One dashboard for every listing: reservations, guests, tasks and staff.
+- Channel management: connect the booking sites a property already sells on and keep one master calendar.
+- Calendar sync: bookings from each connected channel update the master calendar, and clashes are surfaced for review.
+- Partner accounts and payouts: give owners and co-owners a view of their own properties and their share.
+- AI Assistant: ask questions about your own portfolio data, such as occupancy, arrivals or bookings by channel, inside the dashboard.
+
+## Who it is for
+Owners and managers of villas, homestays, flats and serviced apartments, and hotels with many rooms. Owners count listings; hotels count rooms.
+
+## Pricing
+See https://www.simplifiedmanagement.in/pricing for current plans. Prices include 18% GST.
+
+## Key pages
+- Home: https://www.simplifiedmanagement.in/
+- Product: https://www.simplifiedmanagement.in/services
+- Solutions: https://www.simplifiedmanagement.in/solutions
+- Integrations: https://www.simplifiedmanagement.in/integrations
+- Pricing: https://www.simplifiedmanagement.in/pricing
+- Blog: https://www.simplifiedmanagement.in/blog
+- About: https://www.simplifiedmanagement.in/about
+- Contact: https://www.simplifiedmanagement.in/contact
+- Request a demo: https://www.simplifiedmanagement.in/demo
+
+## Contact
+Email: info@simplifiedmanagement.in
+Phone and WhatsApp: +91 98240 04043
+Location: Viman Nagar, Pune, Maharashtra, India
+Instagram: https://www.instagram.com/simplified_management.in/
+Facebook: https://www.facebook.com/profile.php?id=61591756372165
+LinkedIn: https://www.linkedin.com/company/simplified-management-in/
+YouTube: https://www.youtube.com/@simplified_management

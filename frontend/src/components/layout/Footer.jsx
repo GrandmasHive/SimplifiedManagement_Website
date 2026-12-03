@@ -1,6 +1,7 @@
 import Brand from "../ui/Brand";
 import Icon from "../ui/Icon";
 import { founder } from "../../data/leadership";
+import { CookieSettingsLink } from "../site/CookieConsent";
 
 const groups = {
   Product: [
@@ -24,8 +25,8 @@ const groups = {
 const socials = [
   ["Instagram", "instagram", "https://www.instagram.com/simplified_management.in/"],
   ["Facebook", "facebook", "https://www.facebook.com/profile.php?id=61591756372165"],
-  ["YouTube", "youtube", "https://www.youtube.com/"],
-  ["LinkedIn", "linkedin", "https://www.linkedin.com/"],
+  ["YouTube", "youtube", "https://www.youtube.com/@simplified_management"],
+  ["LinkedIn", "linkedin", "https://www.linkedin.com/company/simplified-management-in/"],
 ];
 
 export default function Footer() {
@@ -61,6 +62,7 @@ export default function Footer() {
                   {label}
                 </a>
               ))}
+              {heading === "Resources" && <CookieSettingsLink />}
             </div>
           ))}
         </div>
