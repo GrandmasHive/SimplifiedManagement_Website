@@ -5,3 +5,4 @@ site.tar.gz
 *.log
 dist/
 frontend/dist-ssr
+dist-ssr
