@@ -2,6 +2,117 @@
 export const articles = [
   {
     "readTime": "5 min read",
+    "summary": "OYO's parent reports refund times and payout cycles in its IPO filing. Small hotels and homestays should set and check their own.",
+    "category": "Operations",
+    "slug": "small-properties-refund-and-payout-clock",
+    "sourceUrl": "https://hospitalitytechedition.com/opinion/small-properties-refund-and-payout-clock/",
+    "sections": [
+      {
+        "paragraphs": [
+          "By Sanket Modi, Managing Director, Simplified Management.",
+          "On 5 December, Oravel Stays, the company behind OYO, dated the red herring prospectus for its India listing, which opens for bids on 11 December. Most readers will go to the valuation. The pages I would send a hotel or homestay owner to are the ones about refunds and payouts. My position is that every small property should write down its own refund and payout clock: how fast a guest who cancels gets money back, when each booking site's money is due, and a monthly check that every payout matches the stays it pays for."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "By Sanket Modi, Managing Director, Simplified Management."
+          },
+          {
+            "type": "paragraph",
+            "text": "On 5 December, Oravel Stays, the company behind OYO, dated the red herring prospectus for its India listing, which opens for bids on 11 December. Most readers will go to the valuation. The pages I would send a hotel or homestay owner to are the ones about refunds and payouts. My position is that every small property should write down its own refund and payout clock: how fast a guest who cancels gets money back, when each booking site's money is due, and a monthly check that every payout matches the stays it pays for."
+          }
+        ],
+        "title": ""
+      },
+      {
+        "paragraphs": [
+          "The prospectus describes how money moves on a large booking platform. \"When a Customer books and pays for a stay on our platform, we hold the total amount the Customer has paid at the time of booking or check-in, and initiate the process to remit the payment to the relevant Patron in accordance with our payment reconciliation cycles,\" it says. Those cycles are \"typically on a monthly basis for hotel storefronts and prior to stay basis in our home storefronts.\" Patron is the filing's word for the property partner.",
+          "The company also reports refunds as an operating number. Its average time from a refund request to the start of the refund was 20.09 hours in the three months to 30 June 2026, against 30.90 hours in fiscal 2024. Total refunds were ₹1,212.35 million in fiscal 2026, or 1.30% of revenue from operations, down from ₹2,299.40 million, or 4.27%, in fiscal 2024. Cancellation income gets its own line too: ₹933.74 million in fiscal 2026. The filing puts its Indian hotel count at 16,269 storefronts as of 30 June 2026.",
+          "The filing ties this money to internal controls. \"Our ability to manage and account accurately for the cash underlying our Customer funds requires a high level of internal controls,\" the prospectus says. A company preparing to list treats the time between a guest's payment and the property's payout as something to measure and report. A ten-room property handles the same kind of money in the same gap, at a smaller size."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The prospectus describes how money moves on a large booking platform. \"When a Customer books and pays for a stay on our platform, we hold the total amount the Customer has paid at the time of booking or check-in, and initiate the process to remit the payment to the relevant Patron in accordance with our payment reconciliation cycles,\" it says. Those cycles are \"typically on a monthly basis for hotel storefronts and prior to stay basis in our home storefronts.\" Patron is the filing's word for the property partner."
+          },
+          {
+            "type": "paragraph",
+            "text": "The company also reports refunds as an operating number. Its average time from a refund request to the start of the refund was 20.09 hours in the three months to 30 June 2026, against 30.90 hours in fiscal 2024. Total refunds were ₹1,212.35 million in fiscal 2026, or 1.30% of revenue from operations, down from ₹2,299.40 million, or 4.27%, in fiscal 2024. Cancellation income gets its own line too: ₹933.74 million in fiscal 2026. The filing puts its Indian hotel count at 16,269 storefronts as of 30 June 2026."
+          },
+          {
+            "type": "paragraph",
+            "text": "The filing ties this money to internal controls. \"Our ability to manage and account accurately for the cash underlying our Customer funds requires a high level of internal controls,\" the prospectus says. A company preparing to list treats the time between a guest's payment and the property's payout as something to measure and report. A ten-room property handles the same kind of money in the same gap, at a smaller size."
+          }
+        ],
+        "title": "What the filing says about the money in between"
+      },
+      {
+        "paragraphs": [
+          "A guest who cancels asks one thing: when the money comes back. If the answer depends on who picks up the phone, the property has no rule. A written rule says how many days before arrival a booking can be cancelled, how much comes back, and within how many days the refund is sent. It goes on the confirmation, so the guest reads it before any argument starts.",
+          "The payout side is harder to see. Money from a booking site arrives on that site's cycle, often as one transfer covering many stays, with cancellations and changes already applied. The filing's own wording says changes and cancellations \"may result in funds being returned to the Customers.\" If the owner does not match each transfer to the stays behind it, a short or missing amount sits inside a total and is noticed months later, if at all. This is the same booking list I argued for in the column on homestay records, used for one more job."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A guest who cancels asks one thing: when the money comes back. If the answer depends on who picks up the phone, the property has no rule. A written rule says how many days before arrival a booking can be cancelled, how much comes back, and within how many days the refund is sent. It goes on the confirmation, so the guest reads it before any argument starts."
+          },
+          {
+            "type": "paragraph",
+            "text": "The payout side is harder to see. Money from a booking site arrives on that site's cycle, often as one transfer covering many stays, with cancellations and changes already applied. The filing's own wording says changes and cancellations \"may result in funds being returned to the Customers.\" If the owner does not match each transfer to the stays behind it, a short or missing amount sits inside a total and is noticed months later, if at all. This is the same booking list I argued for in the column on homestay records, used for one more job."
+          }
+        ],
+        "title": "Why a small property needs its own clock"
+      },
+      {
+        "paragraphs": [
+          "The best objection is that booking sites already run refunds and payouts, the filing shows one large platform starting refunds in under a day on average, and an owner's time is better spent with guests. On that view, a property's own refund and payout clock duplicates work that the sites do with far more staff and software.",
+          "I agree that each site should run its own refunds. Its clock still covers only its own bookings. Phone, walk-in and direct bookings have no other clock, and those guests judge the property by the same standard. On payouts, the platform's cycle is the platform's: a monthly reconciliation means the owner has to check the month's payout against the month's stays, or the next statement arrives on top of an unanswered question. The filing itself counts payments to partners and refunds to guests as turnaround periods it must keep. A property can hold itself to the same idea with a notebook and a calendar."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The best objection is that booking sites already run refunds and payouts, the filing shows one large platform starting refunds in under a day on average, and an owner's time is better spent with guests. On that view, a property's own refund and payout clock duplicates work that the sites do with far more staff and software."
+          },
+          {
+            "type": "paragraph",
+            "text": "I agree that each site should run its own refunds. Its clock still covers only its own bookings. Phone, walk-in and direct bookings have no other clock, and those guests judge the property by the same standard. On payouts, the platform's cycle is the platform's: a monthly reconciliation means the owner has to check the month's payout against the month's stays, or the next statement arrives on top of an unanswered question. The filing itself counts payments to partners and refunds to guests as turnaround periods it must keep. A property can hold itself to the same idea with a notebook and a calendar."
+          }
+        ],
+        "title": "The strongest case against"
+      },
+      {
+        "paragraphs": [
+          "Write one refund rule and use it on every channel where the sites allow it: the cancellation window, the amount returned and the number of days to send it. Keep a payout calendar with one line per booking site: when its payment is due and which stays it covers. At each month end, match every payout line to a booking, mark every cancellation as refunded or kept under the rule, and list each difference to raise with that site in the same month. Give the check to one named person.",
+          "The same discipline sits under pricing busy dates by a written rule, and it matters more as payment businesses keep moving into hotel bookings, as with Flex's acquisition of Selfbook. Start with November's payouts this week, while each of those stays is still easy to trace.",
+          "Source: Oravel Stays Limited, Red Herring Prospectus (5 December 2026)",
+          "This column first appeared on HospitalityTech Edition: https://hospitalitytechedition.com/opinion/small-properties-refund-and-payout-clock/"
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Write one refund rule and use it on every channel where the sites allow it: the cancellation window, the amount returned and the number of days to send it. Keep a payout calendar with one line per booking site: when its payment is due and which stays it covers. At each month end, match every payout line to a booking, mark every cancellation as refunded or kept under the rule, and list each difference to raise with that site in the same month. Give the check to one named person."
+          },
+          {
+            "type": "paragraph",
+            "text": "The same discipline sits under pricing busy dates by a written rule, and it matters more as payment businesses keep moving into hotel bookings, as with Flex's acquisition of Selfbook. Start with November's payouts this week, while each of those stays is still easy to trace."
+          },
+          {
+            "type": "paragraph",
+            "text": "Source: Oravel Stays Limited, Red Herring Prospectus (5 December 2026)"
+          },
+          {
+            "type": "paragraph",
+            "text": "This column first appeared on HospitalityTech Edition: https://hospitalitytechedition.com/opinion/small-properties-refund-and-payout-clock/"
+          }
+        ],
+        "title": "What to write down this month"
+      }
+    ],
+    "title": "Small Properties Should Write Down Their Refund and Payout Clock",
+    "date": "9 December 2026"
+  },
+  {
+    "readTime": "5 min read",
     "summary": "New central and state homestay support asks owners to prove occupancy and compliance on paper. Sanket Modi says start the records first.",
     "category": "Operations",
     "slug": "homestay-owners-need-records-before-subsidies",
