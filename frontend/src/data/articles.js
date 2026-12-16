@@ -1,6 +1,114 @@
 // Imported from the published Simplified Management blog; no generated article copy.
 export const articles = [
   {
+    "readTime": "4 min read",
+    "summary": "EPFO now lets employers answer PF compliance nudges online. Small hotels and homestays should file the PF return in the same week as payroll.",
+    "category": "Operations",
+    "slug": "small-hotels-close-pf-return-with-payroll",
+    "sourceUrl": "https://hospitalitytechedition.com/opinion/small-hotels-close-pf-return-with-payroll/",
+    "sections": [
+      {
+        "paragraphs": [
+          "By Sanket Modi, Managing Director, Simplified Management.",
+          "On 10 December the Employees' Provident Fund Organisation opened a page where employers can answer its compliance alerts online. EPFO already emails a monthly nudge to establishments that filed an Electronic Challan-cum-Return without paying the contributions, or filed nothing at all for a wage month. Those nudges now carry a response link, and EPFO says they will also go out by SMS and WhatsApp. My position is that every hotel, homestay and serviced apartment with staff on provident fund should close the month's PF return in the same week it closes payroll, with one person who owns it and one folder for each wage month."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "By Sanket Modi, Managing Director, Simplified Management."
+          },
+          {
+            "type": "paragraph",
+            "text": "On 10 December the Employees' Provident Fund Organisation opened a page where employers can answer its compliance alerts online. EPFO already emails a monthly nudge to establishments that filed an Electronic Challan-cum-Return without paying the contributions, or filed nothing at all for a wage month. Those nudges now carry a response link, and EPFO says they will also go out by SMS and WhatsApp. My position is that every hotel, homestay and serviced apartment with staff on provident fund should close the month's PF return in the same week it closes payroll, with one person who owns it and one folder for each wage month."
+          }
+        ],
+        "title": ""
+      },
+      {
+        "paragraphs": [
+          "The release lists what an employer can do on the page. It can confirm that contributions were already paid and give the Transaction Reference Number, acknowledge dues and propose a payment date, or explain non-payment: a closure, insolvency, staff transferred to another unit, payment under another EPF code or a merger. It can report partial payments, wage disputes over certain employees or technical trouble at remittance, and upload supporting documents. \"Each response submitted through the portal will be time-stamped and linked to the concerned establishment and the corresponding compliance nudge,\" the release says, and \"EPFO will examine the responses and verify the information furnished against its records.\"",
+          "EPFO is plain about what a nudge is for. \"These nudges serve as reminders of the employers' statutory obligations and provide an opportunity for voluntary compliance before initiation of enforcement proceedings,\" the release says. Every answer the page accepts rests on a reference number, a date or a document that the employer already holds."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The release lists what an employer can do on the page. It can confirm that contributions were already paid and give the Transaction Reference Number, acknowledge dues and propose a payment date, or explain non-payment: a closure, insolvency, staff transferred to another unit, payment under another EPF code or a merger. It can report partial payments, wage disputes over certain employees or technical trouble at remittance, and upload supporting documents. \"Each response submitted through the portal will be time-stamped and linked to the concerned establishment and the corresponding compliance nudge,\" the release says, and \"EPFO will examine the responses and verify the information furnished against its records.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "EPFO is plain about what a nudge is for. \"These nudges serve as reminders of the employers' statutory obligations and provide an opportunity for voluntary compliance before initiation of enforcement proceedings,\" the release says. Every answer the page accepts rests on a reference number, a date or a document that the employer already holds."
+          }
+        ],
+        "title": "What the new page asks an employer to show"
+      },
+      {
+        "paragraphs": [
+          "At a small property the person who runs payroll is often the owner, the manager or an outside accountant who sees the staff list once a month. A housekeeper who joins for the winter season, a cook who leaves after the festival rush, a front office hand moved to the owner's second property: each one changes who should be on that month's return. HospitalityTech has argued that peak season turnover needs a name and a time on every task. The PF return is one of those tasks, and in a busy month it is easy to leave without an owner.",
+          "The online reply does not change the cost of a delay. The release says \"the statutory provisions relating to interest and damages for delayed remittance of contributions will continue to apply in accordance with the law.\" A response on the portal records the explanation. What is owed for the late payment still stands."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "At a small property the person who runs payroll is often the owner, the manager or an outside accountant who sees the staff list once a month. A housekeeper who joins for the winter season, a cook who leaves after the festival rush, a front office hand moved to the owner's second property: each one changes who should be on that month's return. HospitalityTech has argued that peak season turnover needs a name and a time on every task. The PF return is one of those tasks, and in a busy month it is easy to leave without an owner."
+          },
+          {
+            "type": "paragraph",
+            "text": "The online reply does not change the cost of a delay. The release says \"the statutory provisions relating to interest and damages for delayed remittance of contributions will continue to apply in accordance with the law.\" A response on the portal records the explanation. What is owed for the late payment still stands."
+          }
+        ],
+        "title": "Where small properties slip"
+      },
+      {
+        "paragraphs": [
+          "The strongest objection is that this is what the accountant is paid for, and that an owner has guests to look after. For the filing itself, that holds. The accountant can only file what the property sends, though. If November's joiners and leavers reach the accountant in the second week of January, the return is late or wrong before anyone has opened the portal. When a nudge does arrive, the answer the page asks for has to come from the property's own records: the payment reference, the date, the reason, the proof. The staff list that feeds the return starts at the property, so the property has to keep it current."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The strongest objection is that this is what the accountant is paid for, and that an owner has guests to look after. For the filing itself, that holds. The accountant can only file what the property sends, though. If November's joiners and leavers reach the accountant in the second week of January, the return is late or wrong before anyone has opened the portal. When a nudge does arrive, the answer the page asks for has to come from the property's own records: the payment reference, the date, the reason, the proof. The staff list that feeds the return starts at the property, so the property has to keep it current."
+          }
+        ],
+        "title": "The case for leaving it to the accountant"
+      },
+      {
+        "paragraphs": [
+          "Coverage is widening on the health insurance side too. At its 200th meeting on 14 December, the Employees' State Insurance Corporation reported that the employers' establishments it covers rose to 29.63 lakh from 24.84 lakh during 2025-26, with the scheme now in 728 districts across 36 states and union territories. It was the first meeting of the Corporation constituted under the Code on Social Security, 2020, following the Gazette notification of 4 December 2026. More small employers are being brought in, and EPFO's follow-up now reaches the mobile number registered with it, which at a small property may be the owner's own phone."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Coverage is widening on the health insurance side too. At its 200th meeting on 14 December, the Employees' State Insurance Corporation reported that the employers' establishments it covers rose to 29.63 lakh from 24.84 lakh during 2025-26, with the scheme now in 728 districts across 36 states and union territories. It was the first meeting of the Corporation constituted under the Code on Social Security, 2020, following the Gazette notification of 4 December 2026. More small employers are being brought in, and EPFO's follow-up now reaches the mobile number registered with it, which at a small property may be the owner's own phone."
+          }
+        ],
+        "title": "More small employers are inside the system"
+      },
+      {
+        "paragraphs": [
+          "Close the staff list before payroll: everyone who joined, left or moved to another unit during the month, with dates. Send that list to whoever files the return in the same week. When the contribution is paid, save the Transaction Reference Number in a folder for that wage month with the payment proof and the return. Name one person, the owner or the manager, who reads the registered email and mobile for EPFO messages and answers a nudge in the week it arrives. It is the same monthly matching that sits behind a written refund and payout clock, and it is easier to run from records kept from the start. December's payroll, with the season's new hires on it, is the right one to begin with.",
+          "Source: EPFO Launches Non-Compliance Alert Response portal (Ministry of Labour and Employment, Press Information Bureau, 10 December 2026); 200th Meeting of ESI Corporation (Ministry of Labour and Employment, Press Information Bureau, 14 December 2026)",
+          "This column first appeared on HospitalityTech Edition: https://hospitalitytechedition.com/opinion/small-hotels-close-pf-return-with-payroll/"
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Close the staff list before payroll: everyone who joined, left or moved to another unit during the month, with dates. Send that list to whoever files the return in the same week. When the contribution is paid, save the Transaction Reference Number in a folder for that wage month with the payment proof and the return. Name one person, the owner or the manager, who reads the registered email and mobile for EPFO messages and answers a nudge in the week it arrives. It is the same monthly matching that sits behind a written refund and payout clock, and it is easier to run from records kept from the start. December's payroll, with the season's new hires on it, is the right one to begin with."
+          },
+          {
+            "type": "paragraph",
+            "text": "Source: EPFO Launches Non-Compliance Alert Response portal (Ministry of Labour and Employment, Press Information Bureau, 10 December 2026); 200th Meeting of ESI Corporation (Ministry of Labour and Employment, Press Information Bureau, 14 December 2026)"
+          },
+          {
+            "type": "paragraph",
+            "text": "This column first appeared on HospitalityTech Edition: https://hospitalitytechedition.com/opinion/small-hotels-close-pf-return-with-payroll/"
+          }
+        ],
+        "title": "What to do with this month's payroll"
+      }
+    ],
+    "title": "Small Hotels Should Close the PF Return in the Same Week as Payroll",
+    "date": "16 December 2026"
+  },
+  {
     "readTime": "5 min read",
     "summary": "OYO's parent reports refund times and payout cycles in its IPO filing. Small hotels and homestays should set and check their own.",
     "category": "Operations",
