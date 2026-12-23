@@ -2,6 +2,117 @@
 export const articles = [
   {
     "readTime": "4 min read",
+    "summary": "The tourism ministry's year-end review puts 2025 domestic visits at 428.5 crore. Small properties should map their own 2027 dates from their bookings.",
+    "category": "Operations",
+    "slug": "small-properties-map-2027-busy-dates-in-january",
+    "sourceUrl": "https://hospitalitytechedition.com/opinion/small-properties-map-2027-busy-dates-in-january/",
+    "sections": [
+      {
+        "paragraphs": [
+          "By Sanket Modi, Managing Director, Simplified Management.",
+          "On 22 December the Ministry of Tourism published its year-end review for 2026. The headline figures are large: domestic tourist visits rose from 128.3 crore in 2014 to 428.5 crore in 2025, and tourism accounted for 9.9 crore jobs in 2025, according to the review. My position is that an independent hotel, homestay or villa should treat those totals as background and spend January building its own calendar for 2027: every date that filled last year, every local event that will bring guests this year, and where each booking came from."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "By Sanket Modi, Managing Director, Simplified Management."
+          },
+          {
+            "type": "paragraph",
+            "text": "On 22 December the Ministry of Tourism published its year-end review for 2026. The headline figures are large: domestic tourist visits rose from 128.3 crore in 2014 to 428.5 crore in 2025, and tourism accounted for 9.9 crore jobs in 2025, according to the review. My position is that an independent hotel, homestay or villa should treat those totals as background and spend January building its own calendar for 2027: every date that filled last year, every local event that will bring guests this year, and where each booking came from."
+          }
+        ],
+        "title": ""
+      },
+      {
+        "paragraphs": [
+          "Past the totals, the review describes a ministry trying to move travellers around the map. It lists Dekho Apna Desh 2.0 as \"the mission to redistribute tourism demand towards lesser-known, tourism-ready destinations.\" It reports that six projects under the Pilgrimage Rejuvenation and Spiritual Heritage Augmentation Drive (PRASHAD), worth ₹225.02 crore, were completed in 2026, including work at Parshuram Kund, Mata Mansa Devi Temple, Bom Jesus Basilica and Tripura Sundari Temple. Three more were sanctioned this year, at temples in Nellore, Morena and Mayurbhanj. Under the tribal homestay sub-scheme, eight projects covering 495 homestays in 14 clusters were sanctioned in 2026.",
+          "The review adds that the ministry kept promoting destination weddings through its 'India Says I Do' initiative and conferences through 'Meet in India', and that a gratis multiple-entry e-Visa valid for 30 days was extended to nationals of all 11 ASEAN member states.",
+          "Each of those is a local change. A finished temple project changes who arrives in one town and on which days. A new cluster of homestays changes the supply in one valley. A national count of visits cannot tell an owner in either place what next March will look like."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Past the totals, the review describes a ministry trying to move travellers around the map. It lists Dekho Apna Desh 2.0 as \"the mission to redistribute tourism demand towards lesser-known, tourism-ready destinations.\" It reports that six projects under the Pilgrimage Rejuvenation and Spiritual Heritage Augmentation Drive (PRASHAD), worth ₹225.02 crore, were completed in 2026, including work at Parshuram Kund, Mata Mansa Devi Temple, Bom Jesus Basilica and Tripura Sundari Temple. Three more were sanctioned this year, at temples in Nellore, Morena and Mayurbhanj. Under the tribal homestay sub-scheme, eight projects covering 495 homestays in 14 clusters were sanctioned in 2026."
+          },
+          {
+            "type": "paragraph",
+            "text": "The review adds that the ministry kept promoting destination weddings through its 'India Says I Do' initiative and conferences through 'Meet in India', and that a gratis multiple-entry e-Visa valid for 30 days was extended to nationals of all 11 ASEAN member states."
+          },
+          {
+            "type": "paragraph",
+            "text": "Each of those is a local change. A finished temple project changes who arrives in one town and on which days. A new cluster of homestays changes the supply in one valley. A national count of visits cannot tell an owner in either place what next March will look like."
+          }
+        ],
+        "title": "What the review says about where demand is going"
+      },
+      {
+        "paragraphs": [
+          "The strongest objection is that the trend does the work. If domestic visits more than tripled between 2014 and 2025, a property in a sensible location will fill on long weekends and festival dates anyway, and the owner of a two-room homestay has better uses for January than a planning exercise. There is something to this. Growth of that size lifts most places, and plenty of small properties have done well without a written plan.",
+          "My answer is that growth on average and growth at one address are different things, and the review itself says the ministry wants demand to move between places. A property on a busy circuit last year may see some of its guests drawn to a newly promoted destination nearby. A property close to one of this year's completed pilgrimage projects may see its busy days shift to the temple calendar. In both cases the owner learns about it from bookings, and the owner who already has last year's bookings laid out by date and source learns first."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The strongest objection is that the trend does the work. If domestic visits more than tripled between 2014 and 2025, a property in a sensible location will fill on long weekends and festival dates anyway, and the owner of a two-room homestay has better uses for January than a planning exercise. There is something to this. Growth of that size lifts most places, and plenty of small properties have done well without a written plan."
+          },
+          {
+            "type": "paragraph",
+            "text": "My answer is that growth on average and growth at one address are different things, and the review itself says the ministry wants demand to move between places. A property on a busy circuit last year may see some of its guests drawn to a newly promoted destination nearby. A property close to one of this year's completed pilgrimage projects may see its busy days shift to the temple calendar. In both cases the owner learns about it from bookings, and the owner who already has last year's bookings laid out by date and source learns first."
+          }
+        ],
+        "title": "The case for leaving it to the market"
+      },
+      {
+        "paragraphs": [
+          "The work fits on one sheet per month. Start with your own records: for each date in 2026, the nights sold, the booking site or person each booking came through, and whether the guest was a family, a wedding party, a pilgrim group or a business traveller. Mark the dates that sold out early and the ones that filled late. Then add what you know is coming near you in 2027: festival and fair dates at the local temple or shrine, wedding dates guests have already asked about, school holidays in the cities your guests travel from, and the long weekends.",
+          "With that sheet in hand, the decisions that cost money get made in January. Rates for busy dates can follow a written rule set weeks ahead. Extra housekeeping help can be confirmed for the weeks when stays run back to back. Past guests on your own repeat guest list can hear from you before the dates they booked last year come round again."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The work fits on one sheet per month. Start with your own records: for each date in 2026, the nights sold, the booking site or person each booking came through, and whether the guest was a family, a wedding party, a pilgrim group or a business traveller. Mark the dates that sold out early and the ones that filled late. Then add what you know is coming near you in 2027: festival and fair dates at the local temple or shrine, wedding dates guests have already asked about, school holidays in the cities your guests travel from, and the long weekends."
+          },
+          {
+            "type": "paragraph",
+            "text": "With that sheet in hand, the decisions that cost money get made in January. Rates for busy dates can follow a written rule set weeks ahead. Extra housekeeping help can be confirmed for the weeks when stays run back to back. Past guests on your own repeat guest list can hear from you before the dates they booked last year come round again."
+          }
+        ],
+        "title": "What a 2027 calendar holds"
+      },
+      {
+        "paragraphs": [
+          "The review says the ministry strengthened its National Integrated Database of Hospitality Industry (NIDHI+) portal, with outreach for registration and renewal. In a Rajya Sabha reply on 21 December, the minister put the units registered on the portal at 60,290 accommodation units and 2,907 rural homestays across the country. The review also describes a National Digital Tourism Stack that \"envisages a common digital ecosystem to improve discoverability, enable bookings and expand market access for local service providers\", and its final form is still to come. A property whose registration is current and whose own booking records are in order will be ready to use it on the day it opens.",
+          "The first step takes one evening. Print December 2026's bookings, mark each one by date and source, and start January's sheet from it.",
+          "Source: Year End Review 2026: Ministry of Tourism (Press Information Bureau, 22 December 2026); Promotion of National Integrated Database of Hospitality Industry (NIDHI+) (Ministry of Tourism, Press Information Bureau, 21 December 2026)",
+          "This column first appeared on HospitalityTech Edition: https://hospitalitytechedition.com/opinion/small-properties-map-2027-busy-dates-in-january/"
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The review says the ministry strengthened its National Integrated Database of Hospitality Industry (NIDHI+) portal, with outreach for registration and renewal. In a Rajya Sabha reply on 21 December, the minister put the units registered on the portal at 60,290 accommodation units and 2,907 rural homestays across the country. The review also describes a National Digital Tourism Stack that \"envisages a common digital ecosystem to improve discoverability, enable bookings and expand market access for local service providers\", and its final form is still to come. A property whose registration is current and whose own booking records are in order will be ready to use it on the day it opens."
+          },
+          {
+            "type": "paragraph",
+            "text": "The first step takes one evening. Print December 2026's bookings, mark each one by date and source, and start January's sheet from it."
+          },
+          {
+            "type": "paragraph",
+            "text": "Source: Year End Review 2026: Ministry of Tourism (Press Information Bureau, 22 December 2026); Promotion of National Integrated Database of Hospitality Industry (NIDHI+) (Ministry of Tourism, Press Information Bureau, 21 December 2026)"
+          },
+          {
+            "type": "paragraph",
+            "text": "This column first appeared on HospitalityTech Edition: https://hospitalitytechedition.com/opinion/small-properties-map-2027-busy-dates-in-january/"
+          }
+        ],
+        "title": "Where the ministry's own register fits"
+      }
+    ],
+    "title": "Small Properties Should Map Their 2027 Busy Dates in January",
+    "date": "23 December 2026"
+  },
+  {
+    "readTime": "4 min read",
     "summary": "EPFO now lets employers answer PF compliance nudges online. Small hotels and homestays should file the PF return in the same week as payroll.",
     "category": "Operations",
     "slug": "small-hotels-close-pf-return-with-payroll",
