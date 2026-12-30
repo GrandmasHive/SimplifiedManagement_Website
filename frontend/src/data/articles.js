@@ -2,6 +2,122 @@
 export const articles = [
   {
     "readTime": "4 min read",
+    "summary": "A new government dashboard flags spikes in complaints by company, sector and city. Small properties should settle each guest complaint before that point.",
+    "category": "Operations",
+    "slug": "small-properties-log-every-guest-complaint",
+    "sourceUrl": "https://hospitalitytechedition.com/opinion/small-properties-log-every-guest-complaint/",
+    "sections": [
+      {
+        "paragraphs": [
+          "By Sanket Modi, Managing Director, Simplified Management.",
+          "On 24 December, at the National Consumer Day event in New Delhi, the Department of Consumer Affairs launched the SAJAG Dashboard for the National Consumer Helpline. According to the ministry's release, its statistical alert mechanism \"identifies unusual increases in complaints against companies, sectors or specific cities, enabling timely intervention.\" My position is that an independent hotel, homestay or villa should keep one written log of every guest complaint, from every channel, with a named person who answers each one inside a fixed time. A complaint settled at the property stays a conversation with one guest. A complaint that leaves the property becomes a line in somebody else's count."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "By Sanket Modi, Managing Director, Simplified Management."
+          },
+          {
+            "type": "paragraph",
+            "text": "On 24 December, at the National Consumer Day event in New Delhi, the Department of Consumer Affairs launched the SAJAG Dashboard for the National Consumer Helpline. According to the ministry's release, its statistical alert mechanism \"identifies unusual increases in complaints against companies, sectors or specific cities, enabling timely intervention.\" My position is that an independent hotel, homestay or villa should keep one written log of every guest complaint, from every channel, with a named person who answers each one inside a fixed time. A complaint settled at the property stays a conversation with one guest. A complaint that leaves the property becomes a line in somebody else's count."
+          }
+        ],
+        "title": ""
+      },
+      {
+        "paragraphs": [
+          "Average monthly grievances to the helpline rose from around 1.12 lakh in 2024 to 2.18 lakh in 2026, the release says, and the share arriving through digital modes rose from 56 per cent to 64 per cent. Consumers can reach it on the toll-free number 1915 in 17 languages, and also through WhatsApp, SMS, a mobile app, the web portal and UMANG. Between April 2025 and November 2026 it facilitated refunds of more than ₹165 crore across 35 sectors.",
+          "The release adds that insights from the dashboard can be shared with the Central Consumer Protection Authority and other regulators. The CCPA issued 43 orders and imposed penalties of ₹1.68 crore in the last four months, and in six years it has passed 189 orders and issued seven major guidelines, addressing misleading advertisements, unfair trade practices, dark patterns and other concerns. In the ministry's account of his speech, Consumer Affairs Minister Pralhad Joshi stressed \"that consumers should not feel helpless, and manufacturers should not feel harassed.\"",
+          "For a guest standing in a room with a broken geyser, a complaint to a government helpline is now as easy as a message to the front desk. The property's job is to make the front desk the better choice."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Average monthly grievances to the helpline rose from around 1.12 lakh in 2024 to 2.18 lakh in 2026, the release says, and the share arriving through digital modes rose from 56 per cent to 64 per cent. Consumers can reach it on the toll-free number 1915 in 17 languages, and also through WhatsApp, SMS, a mobile app, the web portal and UMANG. Between April 2025 and November 2026 it facilitated refunds of more than ₹165 crore across 35 sectors."
+          },
+          {
+            "type": "paragraph",
+            "text": "The release adds that insights from the dashboard can be shared with the Central Consumer Protection Authority and other regulators. The CCPA issued 43 orders and imposed penalties of ₹1.68 crore in the last four months, and in six years it has passed 189 orders and issued seven major guidelines, addressing misleading advertisements, unfair trade practices, dark patterns and other concerns. In the ministry's account of his speech, Consumer Affairs Minister Pralhad Joshi stressed \"that consumers should not feel helpless, and manufacturers should not feel harassed.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "For a guest standing in a room with a broken geyser, a complaint to a government helpline is now as easy as a message to the front desk. The property's job is to make the front desk the better choice."
+          }
+        ],
+        "title": "What the release says about complaints"
+      },
+      {
+        "paragraphs": [
+          "The strongest objection is that none of this is aimed at a six-room homestay. The minister called for greater accountability of e-commerce platforms, and the release reports that the Secretary of the department, speaking about dark patterns, said those platforms had been asked to undertake annual self-audits. Most unhappy guests at a small property never call anyone. They leave a low score on a booking site and move on. Seen that way, a complaint log is paperwork for a team already short of hands.",
+          "I accept that the enforcement figures are mostly about larger companies. My answer is that the log is cheap, and going without one is expensive in ways that have little to do with a regulator. The guest who writes on WhatsApp late at night, then to the booking site, then in a review, is one guest with one problem. If three people at the property each saw part of it and nobody owned it, the property answers the same grievance in three places, late, with three different stories. The government's new dashboard exists to spot patterns in complaints. A small property can do the same with its own guests, at a size where the pattern is still a leaking pipe in one room or a checkout bill that nobody explained."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The strongest objection is that none of this is aimed at a six-room homestay. The minister called for greater accountability of e-commerce platforms, and the release reports that the Secretary of the department, speaking about dark patterns, said those platforms had been asked to undertake annual self-audits. Most unhappy guests at a small property never call anyone. They leave a low score on a booking site and move on. Seen that way, a complaint log is paperwork for a team already short of hands."
+          },
+          {
+            "type": "paragraph",
+            "text": "I accept that the enforcement figures are mostly about larger companies. My answer is that the log is cheap, and going without one is expensive in ways that have little to do with a regulator. The guest who writes on WhatsApp late at night, then to the booking site, then in a review, is one guest with one problem. If three people at the property each saw part of it and nobody owned it, the property answers the same grievance in three places, late, with three different stories. The government's new dashboard exists to spot patterns in complaints. A small property can do the same with its own guests, at a size where the pattern is still a leaking pipe in one room or a checkout bill that nobody explained."
+          }
+        ],
+        "title": "The case for leaving it alone"
+      },
+      {
+        "paragraphs": [
+          "Keep one sheet or one notebook, shared by everyone who talks to guests. Each line records the date and time, the guest's name and booking reference, the channel the complaint came in on (phone, WhatsApp, the booking site's inbox, a review, a word at the desk), what the guest said in their own words, who took ownership, what was done, and when the guest was told. Write the reply time at the top of the sheet: a first answer within the hour while the guest is in house, and within one working day for anything that arrives after checkout.",
+          "The money lines matter most. A dispute over a refund, a deposit or a charge the guest did not expect is the kind most likely to leave the property, so each one should end with the amount, the date it was returned or the reason it was kept, and a copy of what the guest was told. That is the same record an owner needs to keep a written refund and payout clock.",
+          "Reviews belong in the same log. A low score is a complaint that arrived late, and how quickly hotels reply to reviews is already something the industry measures. When the review and the earlier WhatsApp message sit on the same line, the public reply can say what was fixed and on which date."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Keep one sheet or one notebook, shared by everyone who talks to guests. Each line records the date and time, the guest's name and booking reference, the channel the complaint came in on (phone, WhatsApp, the booking site's inbox, a review, a word at the desk), what the guest said in their own words, who took ownership, what was done, and when the guest was told. Write the reply time at the top of the sheet: a first answer within the hour while the guest is in house, and within one working day for anything that arrives after checkout."
+          },
+          {
+            "type": "paragraph",
+            "text": "The money lines matter most. A dispute over a refund, a deposit or a charge the guest did not expect is the kind most likely to leave the property, so each one should end with the amount, the date it was returned or the reason it was kept, and a copy of what the guest was told. That is the same record an owner needs to keep a written refund and payout clock."
+          },
+          {
+            "type": "paragraph",
+            "text": "Reviews belong in the same log. A low score is a complaint that arrived late, and how quickly hotels reply to reviews is already something the industry measures. When the review and the earlier WhatsApp message sit on the same line, the public reply can say what was fixed and on which date."
+          }
+        ],
+        "title": "What the log holds"
+      },
+      {
+        "paragraphs": [
+          "At the end of each month, read the log for repeats. The same complaint three times in a month points to a maintenance job, a training gap or a house rule that guests are not seeing before they book. Guests whose problem was solved well are worth keeping in touch with too, and they belong on the property's own repeat guest list with everyone else.",
+          "The sheet can start this week. Open the WhatsApp chats, the booking site's inbox and the last month of reviews, and copy every complaint onto it with what happened next.",
+          "Source: National Consumer Day 2026 release, Ministry of Consumer Affairs, Food and Public Distribution (Press Information Bureau, 24 December 2026)",
+          "This column first appeared on HospitalityTech Edition: https://hospitalitytechedition.com/opinion/small-properties-log-every-guest-complaint/"
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "At the end of each month, read the log for repeats. The same complaint three times in a month points to a maintenance job, a training gap or a house rule that guests are not seeing before they book. Guests whose problem was solved well are worth keeping in touch with too, and they belong on the property's own repeat guest list with everyone else."
+          },
+          {
+            "type": "paragraph",
+            "text": "The sheet can start this week. Open the WhatsApp chats, the booking site's inbox and the last month of reviews, and copy every complaint onto it with what happened next."
+          },
+          {
+            "type": "paragraph",
+            "text": "Source: National Consumer Day 2026 release, Ministry of Consumer Affairs, Food and Public Distribution (Press Information Bureau, 24 December 2026)"
+          },
+          {
+            "type": "paragraph",
+            "text": "This column first appeared on HospitalityTech Edition: https://hospitalitytechedition.com/opinion/small-properties-log-every-guest-complaint/"
+          }
+        ],
+        "title": "Reading it once a month"
+      }
+    ],
+    "title": "Small Properties Should Log Every Guest Complaint and Answer It",
+    "date": "30 December 2026"
+  },
+  {
+    "readTime": "4 min read",
     "summary": "The tourism ministry's year-end review puts 2025 domestic visits at 428.5 crore. Small properties should map their own 2027 dates from their bookings.",
     "category": "Operations",
     "slug": "small-properties-map-2027-busy-dates-in-january",
