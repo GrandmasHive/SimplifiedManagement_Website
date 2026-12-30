@@ -1,6 +1,452 @@
 // Imported from the published Simplified Management blog; no generated article copy.
 export const articles = [
   {
+    "readTime": "4 min read",
+    "summary": "A new government dashboard flags spikes in complaints by company, sector and city. Small properties should settle each guest complaint before that point.",
+    "category": "Operations",
+    "slug": "small-properties-log-every-guest-complaint",
+    "sourceUrl": "https://hospitalitytechedition.com/opinion/small-properties-log-every-guest-complaint/",
+    "sections": [
+      {
+        "paragraphs": [
+          "By Sanket Modi, Managing Director, Simplified Management.",
+          "On 24 December, at the National Consumer Day event in New Delhi, the Department of Consumer Affairs launched the SAJAG Dashboard for the National Consumer Helpline. According to the ministry's release, its statistical alert mechanism \"identifies unusual increases in complaints against companies, sectors or specific cities, enabling timely intervention.\" My position is that an independent hotel, homestay or villa should keep one written log of every guest complaint, from every channel, with a named person who answers each one inside a fixed time. A complaint settled at the property stays a conversation with one guest. A complaint that leaves the property becomes a line in somebody else's count."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "By Sanket Modi, Managing Director, Simplified Management."
+          },
+          {
+            "type": "paragraph",
+            "text": "On 24 December, at the National Consumer Day event in New Delhi, the Department of Consumer Affairs launched the SAJAG Dashboard for the National Consumer Helpline. According to the ministry's release, its statistical alert mechanism \"identifies unusual increases in complaints against companies, sectors or specific cities, enabling timely intervention.\" My position is that an independent hotel, homestay or villa should keep one written log of every guest complaint, from every channel, with a named person who answers each one inside a fixed time. A complaint settled at the property stays a conversation with one guest. A complaint that leaves the property becomes a line in somebody else's count."
+          }
+        ],
+        "title": ""
+      },
+      {
+        "paragraphs": [
+          "Average monthly grievances to the helpline rose from around 1.12 lakh in 2024 to 2.18 lakh in 2026, the release says, and the share arriving through digital modes rose from 56 per cent to 64 per cent. Consumers can reach it on the toll-free number 1915 in 17 languages, and also through WhatsApp, SMS, a mobile app, the web portal and UMANG. Between April 2025 and November 2026 it facilitated refunds of more than ₹165 crore across 35 sectors.",
+          "The release adds that insights from the dashboard can be shared with the Central Consumer Protection Authority and other regulators. The CCPA issued 43 orders and imposed penalties of ₹1.68 crore in the last four months, and in six years it has passed 189 orders and issued seven major guidelines, addressing misleading advertisements, unfair trade practices, dark patterns and other concerns. In the ministry's account of his speech, Consumer Affairs Minister Pralhad Joshi stressed \"that consumers should not feel helpless, and manufacturers should not feel harassed.\"",
+          "For a guest standing in a room with a broken geyser, a complaint to a government helpline is now as easy as a message to the front desk. The property's job is to make the front desk the better choice."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Average monthly grievances to the helpline rose from around 1.12 lakh in 2024 to 2.18 lakh in 2026, the release says, and the share arriving through digital modes rose from 56 per cent to 64 per cent. Consumers can reach it on the toll-free number 1915 in 17 languages, and also through WhatsApp, SMS, a mobile app, the web portal and UMANG. Between April 2025 and November 2026 it facilitated refunds of more than ₹165 crore across 35 sectors."
+          },
+          {
+            "type": "paragraph",
+            "text": "The release adds that insights from the dashboard can be shared with the Central Consumer Protection Authority and other regulators. The CCPA issued 43 orders and imposed penalties of ₹1.68 crore in the last four months, and in six years it has passed 189 orders and issued seven major guidelines, addressing misleading advertisements, unfair trade practices, dark patterns and other concerns. In the ministry's account of his speech, Consumer Affairs Minister Pralhad Joshi stressed \"that consumers should not feel helpless, and manufacturers should not feel harassed.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "For a guest standing in a room with a broken geyser, a complaint to a government helpline is now as easy as a message to the front desk. The property's job is to make the front desk the better choice."
+          }
+        ],
+        "title": "What the release says about complaints"
+      },
+      {
+        "paragraphs": [
+          "The strongest objection is that none of this is aimed at a six-room homestay. The minister called for greater accountability of e-commerce platforms, and the release reports that the Secretary of the department, speaking about dark patterns, said those platforms had been asked to undertake annual self-audits. Most unhappy guests at a small property never call anyone. They leave a low score on a booking site and move on. Seen that way, a complaint log is paperwork for a team already short of hands.",
+          "I accept that the enforcement figures are mostly about larger companies. My answer is that the log is cheap, and going without one is expensive in ways that have little to do with a regulator. The guest who writes on WhatsApp late at night, then to the booking site, then in a review, is one guest with one problem. If three people at the property each saw part of it and nobody owned it, the property answers the same grievance in three places, late, with three different stories. The government's new dashboard exists to spot patterns in complaints. A small property can do the same with its own guests, at a size where the pattern is still a leaking pipe in one room or a checkout bill that nobody explained."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The strongest objection is that none of this is aimed at a six-room homestay. The minister called for greater accountability of e-commerce platforms, and the release reports that the Secretary of the department, speaking about dark patterns, said those platforms had been asked to undertake annual self-audits. Most unhappy guests at a small property never call anyone. They leave a low score on a booking site and move on. Seen that way, a complaint log is paperwork for a team already short of hands."
+          },
+          {
+            "type": "paragraph",
+            "text": "I accept that the enforcement figures are mostly about larger companies. My answer is that the log is cheap, and going without one is expensive in ways that have little to do with a regulator. The guest who writes on WhatsApp late at night, then to the booking site, then in a review, is one guest with one problem. If three people at the property each saw part of it and nobody owned it, the property answers the same grievance in three places, late, with three different stories. The government's new dashboard exists to spot patterns in complaints. A small property can do the same with its own guests, at a size where the pattern is still a leaking pipe in one room or a checkout bill that nobody explained."
+          }
+        ],
+        "title": "The case for leaving it alone"
+      },
+      {
+        "paragraphs": [
+          "Keep one sheet or one notebook, shared by everyone who talks to guests. Each line records the date and time, the guest's name and booking reference, the channel the complaint came in on (phone, WhatsApp, the booking site's inbox, a review, a word at the desk), what the guest said in their own words, who took ownership, what was done, and when the guest was told. Write the reply time at the top of the sheet: a first answer within the hour while the guest is in house, and within one working day for anything that arrives after checkout.",
+          "The money lines matter most. A dispute over a refund, a deposit or a charge the guest did not expect is the kind most likely to leave the property, so each one should end with the amount, the date it was returned or the reason it was kept, and a copy of what the guest was told. That is the same record an owner needs to keep a written refund and payout clock.",
+          "Reviews belong in the same log. A low score is a complaint that arrived late, and how quickly hotels reply to reviews is already something the industry measures. When the review and the earlier WhatsApp message sit on the same line, the public reply can say what was fixed and on which date."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Keep one sheet or one notebook, shared by everyone who talks to guests. Each line records the date and time, the guest's name and booking reference, the channel the complaint came in on (phone, WhatsApp, the booking site's inbox, a review, a word at the desk), what the guest said in their own words, who took ownership, what was done, and when the guest was told. Write the reply time at the top of the sheet: a first answer within the hour while the guest is in house, and within one working day for anything that arrives after checkout."
+          },
+          {
+            "type": "paragraph",
+            "text": "The money lines matter most. A dispute over a refund, a deposit or a charge the guest did not expect is the kind most likely to leave the property, so each one should end with the amount, the date it was returned or the reason it was kept, and a copy of what the guest was told. That is the same record an owner needs to keep a written refund and payout clock."
+          },
+          {
+            "type": "paragraph",
+            "text": "Reviews belong in the same log. A low score is a complaint that arrived late, and how quickly hotels reply to reviews is already something the industry measures. When the review and the earlier WhatsApp message sit on the same line, the public reply can say what was fixed and on which date."
+          }
+        ],
+        "title": "What the log holds"
+      },
+      {
+        "paragraphs": [
+          "At the end of each month, read the log for repeats. The same complaint three times in a month points to a maintenance job, a training gap or a house rule that guests are not seeing before they book. Guests whose problem was solved well are worth keeping in touch with too, and they belong on the property's own repeat guest list with everyone else.",
+          "The sheet can start this week. Open the WhatsApp chats, the booking site's inbox and the last month of reviews, and copy every complaint onto it with what happened next.",
+          "Source: National Consumer Day 2026 release, Ministry of Consumer Affairs, Food and Public Distribution (Press Information Bureau, 24 December 2026)",
+          "This column first appeared on HospitalityTech Edition: https://hospitalitytechedition.com/opinion/small-properties-log-every-guest-complaint/"
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "At the end of each month, read the log for repeats. The same complaint three times in a month points to a maintenance job, a training gap or a house rule that guests are not seeing before they book. Guests whose problem was solved well are worth keeping in touch with too, and they belong on the property's own repeat guest list with everyone else."
+          },
+          {
+            "type": "paragraph",
+            "text": "The sheet can start this week. Open the WhatsApp chats, the booking site's inbox and the last month of reviews, and copy every complaint onto it with what happened next."
+          },
+          {
+            "type": "paragraph",
+            "text": "Source: National Consumer Day 2026 release, Ministry of Consumer Affairs, Food and Public Distribution (Press Information Bureau, 24 December 2026)"
+          },
+          {
+            "type": "paragraph",
+            "text": "This column first appeared on HospitalityTech Edition: https://hospitalitytechedition.com/opinion/small-properties-log-every-guest-complaint/"
+          }
+        ],
+        "title": "Reading it once a month"
+      }
+    ],
+    "title": "Small Properties Should Log Every Guest Complaint and Answer It",
+    "date": "30 December 2026"
+  },
+  {
+    "readTime": "4 min read",
+    "summary": "The tourism ministry's year-end review puts 2025 domestic visits at 428.5 crore. Small properties should map their own 2027 dates from their bookings.",
+    "category": "Operations",
+    "slug": "small-properties-map-2027-busy-dates-in-january",
+    "sourceUrl": "https://hospitalitytechedition.com/opinion/small-properties-map-2027-busy-dates-in-january/",
+    "sections": [
+      {
+        "paragraphs": [
+          "By Sanket Modi, Managing Director, Simplified Management.",
+          "On 22 December the Ministry of Tourism published its year-end review for 2026. The headline figures are large: domestic tourist visits rose from 128.3 crore in 2014 to 428.5 crore in 2025, and tourism accounted for 9.9 crore jobs in 2025, according to the review. My position is that an independent hotel, homestay or villa should treat those totals as background and spend January building its own calendar for 2027: every date that filled last year, every local event that will bring guests this year, and where each booking came from."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "By Sanket Modi, Managing Director, Simplified Management."
+          },
+          {
+            "type": "paragraph",
+            "text": "On 22 December the Ministry of Tourism published its year-end review for 2026. The headline figures are large: domestic tourist visits rose from 128.3 crore in 2014 to 428.5 crore in 2025, and tourism accounted for 9.9 crore jobs in 2025, according to the review. My position is that an independent hotel, homestay or villa should treat those totals as background and spend January building its own calendar for 2027: every date that filled last year, every local event that will bring guests this year, and where each booking came from."
+          }
+        ],
+        "title": ""
+      },
+      {
+        "paragraphs": [
+          "Past the totals, the review describes a ministry trying to move travellers around the map. It lists Dekho Apna Desh 2.0 as \"the mission to redistribute tourism demand towards lesser-known, tourism-ready destinations.\" It reports that six projects under the Pilgrimage Rejuvenation and Spiritual Heritage Augmentation Drive (PRASHAD), worth ₹225.02 crore, were completed in 2026, including work at Parshuram Kund, Mata Mansa Devi Temple, Bom Jesus Basilica and Tripura Sundari Temple. Three more were sanctioned this year, at temples in Nellore, Morena and Mayurbhanj. Under the tribal homestay sub-scheme, eight projects covering 495 homestays in 14 clusters were sanctioned in 2026.",
+          "The review adds that the ministry kept promoting destination weddings through its 'India Says I Do' initiative and conferences through 'Meet in India', and that a gratis multiple-entry e-Visa valid for 30 days was extended to nationals of all 11 ASEAN member states.",
+          "Each of those is a local change. A finished temple project changes who arrives in one town and on which days. A new cluster of homestays changes the supply in one valley. A national count of visits cannot tell an owner in either place what next March will look like."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Past the totals, the review describes a ministry trying to move travellers around the map. It lists Dekho Apna Desh 2.0 as \"the mission to redistribute tourism demand towards lesser-known, tourism-ready destinations.\" It reports that six projects under the Pilgrimage Rejuvenation and Spiritual Heritage Augmentation Drive (PRASHAD), worth ₹225.02 crore, were completed in 2026, including work at Parshuram Kund, Mata Mansa Devi Temple, Bom Jesus Basilica and Tripura Sundari Temple. Three more were sanctioned this year, at temples in Nellore, Morena and Mayurbhanj. Under the tribal homestay sub-scheme, eight projects covering 495 homestays in 14 clusters were sanctioned in 2026."
+          },
+          {
+            "type": "paragraph",
+            "text": "The review adds that the ministry kept promoting destination weddings through its 'India Says I Do' initiative and conferences through 'Meet in India', and that a gratis multiple-entry e-Visa valid for 30 days was extended to nationals of all 11 ASEAN member states."
+          },
+          {
+            "type": "paragraph",
+            "text": "Each of those is a local change. A finished temple project changes who arrives in one town and on which days. A new cluster of homestays changes the supply in one valley. A national count of visits cannot tell an owner in either place what next March will look like."
+          }
+        ],
+        "title": "What the review says about where demand is going"
+      },
+      {
+        "paragraphs": [
+          "The strongest objection is that the trend does the work. If domestic visits more than tripled between 2014 and 2025, a property in a sensible location will fill on long weekends and festival dates anyway, and the owner of a two-room homestay has better uses for January than a planning exercise. There is something to this. Growth of that size lifts most places, and plenty of small properties have done well without a written plan.",
+          "My answer is that growth on average and growth at one address are different things, and the review itself says the ministry wants demand to move between places. A property on a busy circuit last year may see some of its guests drawn to a newly promoted destination nearby. A property close to one of this year's completed pilgrimage projects may see its busy days shift to the temple calendar. In both cases the owner learns about it from bookings, and the owner who already has last year's bookings laid out by date and source learns first."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The strongest objection is that the trend does the work. If domestic visits more than tripled between 2014 and 2025, a property in a sensible location will fill on long weekends and festival dates anyway, and the owner of a two-room homestay has better uses for January than a planning exercise. There is something to this. Growth of that size lifts most places, and plenty of small properties have done well without a written plan."
+          },
+          {
+            "type": "paragraph",
+            "text": "My answer is that growth on average and growth at one address are different things, and the review itself says the ministry wants demand to move between places. A property on a busy circuit last year may see some of its guests drawn to a newly promoted destination nearby. A property close to one of this year's completed pilgrimage projects may see its busy days shift to the temple calendar. In both cases the owner learns about it from bookings, and the owner who already has last year's bookings laid out by date and source learns first."
+          }
+        ],
+        "title": "The case for leaving it to the market"
+      },
+      {
+        "paragraphs": [
+          "The work fits on one sheet per month. Start with your own records: for each date in 2026, the nights sold, the booking site or person each booking came through, and whether the guest was a family, a wedding party, a pilgrim group or a business traveller. Mark the dates that sold out early and the ones that filled late. Then add what you know is coming near you in 2027: festival and fair dates at the local temple or shrine, wedding dates guests have already asked about, school holidays in the cities your guests travel from, and the long weekends.",
+          "With that sheet in hand, the decisions that cost money get made in January. Rates for busy dates can follow a written rule set weeks ahead. Extra housekeeping help can be confirmed for the weeks when stays run back to back. Past guests on your own repeat guest list can hear from you before the dates they booked last year come round again."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The work fits on one sheet per month. Start with your own records: for each date in 2026, the nights sold, the booking site or person each booking came through, and whether the guest was a family, a wedding party, a pilgrim group or a business traveller. Mark the dates that sold out early and the ones that filled late. Then add what you know is coming near you in 2027: festival and fair dates at the local temple or shrine, wedding dates guests have already asked about, school holidays in the cities your guests travel from, and the long weekends."
+          },
+          {
+            "type": "paragraph",
+            "text": "With that sheet in hand, the decisions that cost money get made in January. Rates for busy dates can follow a written rule set weeks ahead. Extra housekeeping help can be confirmed for the weeks when stays run back to back. Past guests on your own repeat guest list can hear from you before the dates they booked last year come round again."
+          }
+        ],
+        "title": "What a 2027 calendar holds"
+      },
+      {
+        "paragraphs": [
+          "The review says the ministry strengthened its National Integrated Database of Hospitality Industry (NIDHI+) portal, with outreach for registration and renewal. In a Rajya Sabha reply on 21 December, the minister put the units registered on the portal at 60,290 accommodation units and 2,907 rural homestays across the country. The review also describes a National Digital Tourism Stack that \"envisages a common digital ecosystem to improve discoverability, enable bookings and expand market access for local service providers\", and its final form is still to come. A property whose registration is current and whose own booking records are in order will be ready to use it on the day it opens.",
+          "The first step takes one evening. Print December 2026's bookings, mark each one by date and source, and start January's sheet from it.",
+          "Source: Year End Review 2026: Ministry of Tourism (Press Information Bureau, 22 December 2026); Promotion of National Integrated Database of Hospitality Industry (NIDHI+) (Ministry of Tourism, Press Information Bureau, 21 December 2026)",
+          "This column first appeared on HospitalityTech Edition: https://hospitalitytechedition.com/opinion/small-properties-map-2027-busy-dates-in-january/"
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The review says the ministry strengthened its National Integrated Database of Hospitality Industry (NIDHI+) portal, with outreach for registration and renewal. In a Rajya Sabha reply on 21 December, the minister put the units registered on the portal at 60,290 accommodation units and 2,907 rural homestays across the country. The review also describes a National Digital Tourism Stack that \"envisages a common digital ecosystem to improve discoverability, enable bookings and expand market access for local service providers\", and its final form is still to come. A property whose registration is current and whose own booking records are in order will be ready to use it on the day it opens."
+          },
+          {
+            "type": "paragraph",
+            "text": "The first step takes one evening. Print December 2026's bookings, mark each one by date and source, and start January's sheet from it."
+          },
+          {
+            "type": "paragraph",
+            "text": "Source: Year End Review 2026: Ministry of Tourism (Press Information Bureau, 22 December 2026); Promotion of National Integrated Database of Hospitality Industry (NIDHI+) (Ministry of Tourism, Press Information Bureau, 21 December 2026)"
+          },
+          {
+            "type": "paragraph",
+            "text": "This column first appeared on HospitalityTech Edition: https://hospitalitytechedition.com/opinion/small-properties-map-2027-busy-dates-in-january/"
+          }
+        ],
+        "title": "Where the ministry's own register fits"
+      }
+    ],
+    "title": "Small Properties Should Map Their 2027 Busy Dates in January",
+    "date": "23 December 2026"
+  },
+  {
+    "readTime": "4 min read",
+    "summary": "EPFO now lets employers answer PF compliance nudges online. Small hotels and homestays should file the PF return in the same week as payroll.",
+    "category": "Operations",
+    "slug": "small-hotels-close-pf-return-with-payroll",
+    "sourceUrl": "https://hospitalitytechedition.com/opinion/small-hotels-close-pf-return-with-payroll/",
+    "sections": [
+      {
+        "paragraphs": [
+          "By Sanket Modi, Managing Director, Simplified Management.",
+          "On 10 December the Employees' Provident Fund Organisation opened a page where employers can answer its compliance alerts online. EPFO already emails a monthly nudge to establishments that filed an Electronic Challan-cum-Return without paying the contributions, or filed nothing at all for a wage month. Those nudges now carry a response link, and EPFO says they will also go out by SMS and WhatsApp. My position is that every hotel, homestay and serviced apartment with staff on provident fund should close the month's PF return in the same week it closes payroll, with one person who owns it and one folder for each wage month."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "By Sanket Modi, Managing Director, Simplified Management."
+          },
+          {
+            "type": "paragraph",
+            "text": "On 10 December the Employees' Provident Fund Organisation opened a page where employers can answer its compliance alerts online. EPFO already emails a monthly nudge to establishments that filed an Electronic Challan-cum-Return without paying the contributions, or filed nothing at all for a wage month. Those nudges now carry a response link, and EPFO says they will also go out by SMS and WhatsApp. My position is that every hotel, homestay and serviced apartment with staff on provident fund should close the month's PF return in the same week it closes payroll, with one person who owns it and one folder for each wage month."
+          }
+        ],
+        "title": ""
+      },
+      {
+        "paragraphs": [
+          "The release lists what an employer can do on the page. It can confirm that contributions were already paid and give the Transaction Reference Number, acknowledge dues and propose a payment date, or explain non-payment: a closure, insolvency, staff transferred to another unit, payment under another EPF code or a merger. It can report partial payments, wage disputes over certain employees or technical trouble at remittance, and upload supporting documents. \"Each response submitted through the portal will be time-stamped and linked to the concerned establishment and the corresponding compliance nudge,\" the release says, and \"EPFO will examine the responses and verify the information furnished against its records.\"",
+          "EPFO is plain about what a nudge is for. \"These nudges serve as reminders of the employers' statutory obligations and provide an opportunity for voluntary compliance before initiation of enforcement proceedings,\" the release says. Every answer the page accepts rests on a reference number, a date or a document that the employer already holds."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The release lists what an employer can do on the page. It can confirm that contributions were already paid and give the Transaction Reference Number, acknowledge dues and propose a payment date, or explain non-payment: a closure, insolvency, staff transferred to another unit, payment under another EPF code or a merger. It can report partial payments, wage disputes over certain employees or technical trouble at remittance, and upload supporting documents. \"Each response submitted through the portal will be time-stamped and linked to the concerned establishment and the corresponding compliance nudge,\" the release says, and \"EPFO will examine the responses and verify the information furnished against its records.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "EPFO is plain about what a nudge is for. \"These nudges serve as reminders of the employers' statutory obligations and provide an opportunity for voluntary compliance before initiation of enforcement proceedings,\" the release says. Every answer the page accepts rests on a reference number, a date or a document that the employer already holds."
+          }
+        ],
+        "title": "What the new page asks an employer to show"
+      },
+      {
+        "paragraphs": [
+          "At a small property the person who runs payroll is often the owner, the manager or an outside accountant who sees the staff list once a month. A housekeeper who joins for the winter season, a cook who leaves after the festival rush, a front office hand moved to the owner's second property: each one changes who should be on that month's return. HospitalityTech has argued that peak season turnover needs a name and a time on every task. The PF return is one of those tasks, and in a busy month it is easy to leave without an owner.",
+          "The online reply does not change the cost of a delay. The release says \"the statutory provisions relating to interest and damages for delayed remittance of contributions will continue to apply in accordance with the law.\" A response on the portal records the explanation. What is owed for the late payment still stands."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "At a small property the person who runs payroll is often the owner, the manager or an outside accountant who sees the staff list once a month. A housekeeper who joins for the winter season, a cook who leaves after the festival rush, a front office hand moved to the owner's second property: each one changes who should be on that month's return. HospitalityTech has argued that peak season turnover needs a name and a time on every task. The PF return is one of those tasks, and in a busy month it is easy to leave without an owner."
+          },
+          {
+            "type": "paragraph",
+            "text": "The online reply does not change the cost of a delay. The release says \"the statutory provisions relating to interest and damages for delayed remittance of contributions will continue to apply in accordance with the law.\" A response on the portal records the explanation. What is owed for the late payment still stands."
+          }
+        ],
+        "title": "Where small properties slip"
+      },
+      {
+        "paragraphs": [
+          "The strongest objection is that this is what the accountant is paid for, and that an owner has guests to look after. For the filing itself, that holds. The accountant can only file what the property sends, though. If November's joiners and leavers reach the accountant in the second week of January, the return is late or wrong before anyone has opened the portal. When a nudge does arrive, the answer the page asks for has to come from the property's own records: the payment reference, the date, the reason, the proof. The staff list that feeds the return starts at the property, so the property has to keep it current."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The strongest objection is that this is what the accountant is paid for, and that an owner has guests to look after. For the filing itself, that holds. The accountant can only file what the property sends, though. If November's joiners and leavers reach the accountant in the second week of January, the return is late or wrong before anyone has opened the portal. When a nudge does arrive, the answer the page asks for has to come from the property's own records: the payment reference, the date, the reason, the proof. The staff list that feeds the return starts at the property, so the property has to keep it current."
+          }
+        ],
+        "title": "The case for leaving it to the accountant"
+      },
+      {
+        "paragraphs": [
+          "Coverage is widening on the health insurance side too. At its 200th meeting on 14 December, the Employees' State Insurance Corporation reported that the employers' establishments it covers rose to 29.63 lakh from 24.84 lakh during 2025-26, with the scheme now in 728 districts across 36 states and union territories. It was the first meeting of the Corporation constituted under the Code on Social Security, 2020, following the Gazette notification of 4 December 2026. More small employers are being brought in, and EPFO's follow-up now reaches the mobile number registered with it, which at a small property may be the owner's own phone."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Coverage is widening on the health insurance side too. At its 200th meeting on 14 December, the Employees' State Insurance Corporation reported that the employers' establishments it covers rose to 29.63 lakh from 24.84 lakh during 2025-26, with the scheme now in 728 districts across 36 states and union territories. It was the first meeting of the Corporation constituted under the Code on Social Security, 2020, following the Gazette notification of 4 December 2026. More small employers are being brought in, and EPFO's follow-up now reaches the mobile number registered with it, which at a small property may be the owner's own phone."
+          }
+        ],
+        "title": "More small employers are inside the system"
+      },
+      {
+        "paragraphs": [
+          "Close the staff list before payroll: everyone who joined, left or moved to another unit during the month, with dates. Send that list to whoever files the return in the same week. When the contribution is paid, save the Transaction Reference Number in a folder for that wage month with the payment proof and the return. Name one person, the owner or the manager, who reads the registered email and mobile for EPFO messages and answers a nudge in the week it arrives. It is the same monthly matching that sits behind a written refund and payout clock, and it is easier to run from records kept from the start. December's payroll, with the season's new hires on it, is the right one to begin with.",
+          "Source: EPFO Launches Non-Compliance Alert Response portal (Ministry of Labour and Employment, Press Information Bureau, 10 December 2026); 200th Meeting of ESI Corporation (Ministry of Labour and Employment, Press Information Bureau, 14 December 2026)",
+          "This column first appeared on HospitalityTech Edition: https://hospitalitytechedition.com/opinion/small-hotels-close-pf-return-with-payroll/"
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Close the staff list before payroll: everyone who joined, left or moved to another unit during the month, with dates. Send that list to whoever files the return in the same week. When the contribution is paid, save the Transaction Reference Number in a folder for that wage month with the payment proof and the return. Name one person, the owner or the manager, who reads the registered email and mobile for EPFO messages and answers a nudge in the week it arrives. It is the same monthly matching that sits behind a written refund and payout clock, and it is easier to run from records kept from the start. December's payroll, with the season's new hires on it, is the right one to begin with."
+          },
+          {
+            "type": "paragraph",
+            "text": "Source: EPFO Launches Non-Compliance Alert Response portal (Ministry of Labour and Employment, Press Information Bureau, 10 December 2026); 200th Meeting of ESI Corporation (Ministry of Labour and Employment, Press Information Bureau, 14 December 2026)"
+          },
+          {
+            "type": "paragraph",
+            "text": "This column first appeared on HospitalityTech Edition: https://hospitalitytechedition.com/opinion/small-hotels-close-pf-return-with-payroll/"
+          }
+        ],
+        "title": "What to do with this month's payroll"
+      }
+    ],
+    "title": "Small Hotels Should Close the PF Return in the Same Week as Payroll",
+    "date": "16 December 2026"
+  },
+  {
+    "readTime": "5 min read",
+    "summary": "OYO's parent reports refund times and payout cycles in its IPO filing. Small hotels and homestays should set and check their own.",
+    "category": "Operations",
+    "slug": "small-properties-refund-and-payout-clock",
+    "sourceUrl": "https://hospitalitytechedition.com/opinion/small-properties-refund-and-payout-clock/",
+    "sections": [
+      {
+        "paragraphs": [
+          "By Sanket Modi, Managing Director, Simplified Management.",
+          "On 5 December, Oravel Stays, the company behind OYO, dated the red herring prospectus for its India listing, which opens for bids on 11 December. Most readers will go to the valuation. The pages I would send a hotel or homestay owner to are the ones about refunds and payouts. My position is that every small property should write down its own refund and payout clock: how fast a guest who cancels gets money back, when each booking site's money is due, and a monthly check that every payout matches the stays it pays for."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "By Sanket Modi, Managing Director, Simplified Management."
+          },
+          {
+            "type": "paragraph",
+            "text": "On 5 December, Oravel Stays, the company behind OYO, dated the red herring prospectus for its India listing, which opens for bids on 11 December. Most readers will go to the valuation. The pages I would send a hotel or homestay owner to are the ones about refunds and payouts. My position is that every small property should write down its own refund and payout clock: how fast a guest who cancels gets money back, when each booking site's money is due, and a monthly check that every payout matches the stays it pays for."
+          }
+        ],
+        "title": ""
+      },
+      {
+        "paragraphs": [
+          "The prospectus describes how money moves on a large booking platform. \"When a Customer books and pays for a stay on our platform, we hold the total amount the Customer has paid at the time of booking or check-in, and initiate the process to remit the payment to the relevant Patron in accordance with our payment reconciliation cycles,\" it says. Those cycles are \"typically on a monthly basis for hotel storefronts and prior to stay basis in our home storefronts.\" Patron is the filing's word for the property partner.",
+          "The company also reports refunds as an operating number. Its average time from a refund request to the start of the refund was 20.09 hours in the three months to 30 June 2026, against 30.90 hours in fiscal 2024. Total refunds were ₹1,212.35 million in fiscal 2026, or 1.30% of revenue from operations, down from ₹2,299.40 million, or 4.27%, in fiscal 2024. Cancellation income gets its own line too: ₹933.74 million in fiscal 2026. The filing puts its Indian hotel count at 16,269 storefronts as of 30 June 2026.",
+          "The filing ties this money to internal controls. \"Our ability to manage and account accurately for the cash underlying our Customer funds requires a high level of internal controls,\" the prospectus says. A company preparing to list treats the time between a guest's payment and the property's payout as something to measure and report. A ten-room property handles the same kind of money in the same gap, at a smaller size."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The prospectus describes how money moves on a large booking platform. \"When a Customer books and pays for a stay on our platform, we hold the total amount the Customer has paid at the time of booking or check-in, and initiate the process to remit the payment to the relevant Patron in accordance with our payment reconciliation cycles,\" it says. Those cycles are \"typically on a monthly basis for hotel storefronts and prior to stay basis in our home storefronts.\" Patron is the filing's word for the property partner."
+          },
+          {
+            "type": "paragraph",
+            "text": "The company also reports refunds as an operating number. Its average time from a refund request to the start of the refund was 20.09 hours in the three months to 30 June 2026, against 30.90 hours in fiscal 2024. Total refunds were ₹1,212.35 million in fiscal 2026, or 1.30% of revenue from operations, down from ₹2,299.40 million, or 4.27%, in fiscal 2024. Cancellation income gets its own line too: ₹933.74 million in fiscal 2026. The filing puts its Indian hotel count at 16,269 storefronts as of 30 June 2026."
+          },
+          {
+            "type": "paragraph",
+            "text": "The filing ties this money to internal controls. \"Our ability to manage and account accurately for the cash underlying our Customer funds requires a high level of internal controls,\" the prospectus says. A company preparing to list treats the time between a guest's payment and the property's payout as something to measure and report. A ten-room property handles the same kind of money in the same gap, at a smaller size."
+          }
+        ],
+        "title": "What the filing says about the money in between"
+      },
+      {
+        "paragraphs": [
+          "A guest who cancels asks one thing: when the money comes back. If the answer depends on who picks up the phone, the property has no rule. A written rule says how many days before arrival a booking can be cancelled, how much comes back, and within how many days the refund is sent. It goes on the confirmation, so the guest reads it before any argument starts.",
+          "The payout side is harder to see. Money from a booking site arrives on that site's cycle, often as one transfer covering many stays, with cancellations and changes already applied. The filing's own wording says changes and cancellations \"may result in funds being returned to the Customers.\" If the owner does not match each transfer to the stays behind it, a short or missing amount sits inside a total and is noticed months later, if at all. This is the same booking list I argued for in the column on homestay records, used for one more job."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A guest who cancels asks one thing: when the money comes back. If the answer depends on who picks up the phone, the property has no rule. A written rule says how many days before arrival a booking can be cancelled, how much comes back, and within how many days the refund is sent. It goes on the confirmation, so the guest reads it before any argument starts."
+          },
+          {
+            "type": "paragraph",
+            "text": "The payout side is harder to see. Money from a booking site arrives on that site's cycle, often as one transfer covering many stays, with cancellations and changes already applied. The filing's own wording says changes and cancellations \"may result in funds being returned to the Customers.\" If the owner does not match each transfer to the stays behind it, a short or missing amount sits inside a total and is noticed months later, if at all. This is the same booking list I argued for in the column on homestay records, used for one more job."
+          }
+        ],
+        "title": "Why a small property needs its own clock"
+      },
+      {
+        "paragraphs": [
+          "The best objection is that booking sites already run refunds and payouts, the filing shows one large platform starting refunds in under a day on average, and an owner's time is better spent with guests. On that view, a property's own refund and payout clock duplicates work that the sites do with far more staff and software.",
+          "I agree that each site should run its own refunds. Its clock still covers only its own bookings. Phone, walk-in and direct bookings have no other clock, and those guests judge the property by the same standard. On payouts, the platform's cycle is the platform's: a monthly reconciliation means the owner has to check the month's payout against the month's stays, or the next statement arrives on top of an unanswered question. The filing itself counts payments to partners and refunds to guests as turnaround periods it must keep. A property can hold itself to the same idea with a notebook and a calendar."
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The best objection is that booking sites already run refunds and payouts, the filing shows one large platform starting refunds in under a day on average, and an owner's time is better spent with guests. On that view, a property's own refund and payout clock duplicates work that the sites do with far more staff and software."
+          },
+          {
+            "type": "paragraph",
+            "text": "I agree that each site should run its own refunds. Its clock still covers only its own bookings. Phone, walk-in and direct bookings have no other clock, and those guests judge the property by the same standard. On payouts, the platform's cycle is the platform's: a monthly reconciliation means the owner has to check the month's payout against the month's stays, or the next statement arrives on top of an unanswered question. The filing itself counts payments to partners and refunds to guests as turnaround periods it must keep. A property can hold itself to the same idea with a notebook and a calendar."
+          }
+        ],
+        "title": "The strongest case against"
+      },
+      {
+        "paragraphs": [
+          "Write one refund rule and use it on every channel where the sites allow it: the cancellation window, the amount returned and the number of days to send it. Keep a payout calendar with one line per booking site: when its payment is due and which stays it covers. At each month end, match every payout line to a booking, mark every cancellation as refunded or kept under the rule, and list each difference to raise with that site in the same month. Give the check to one named person.",
+          "The same discipline sits under pricing busy dates by a written rule, and it matters more as payment businesses keep moving into hotel bookings, as with Flex's acquisition of Selfbook. Start with November's payouts this week, while each of those stays is still easy to trace.",
+          "Source: Oravel Stays Limited, Red Herring Prospectus (5 December 2026)",
+          "This column first appeared on HospitalityTech Edition: https://hospitalitytechedition.com/opinion/small-properties-refund-and-payout-clock/"
+        ],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Write one refund rule and use it on every channel where the sites allow it: the cancellation window, the amount returned and the number of days to send it. Keep a payout calendar with one line per booking site: when its payment is due and which stays it covers. At each month end, match every payout line to a booking, mark every cancellation as refunded or kept under the rule, and list each difference to raise with that site in the same month. Give the check to one named person."
+          },
+          {
+            "type": "paragraph",
+            "text": "The same discipline sits under pricing busy dates by a written rule, and it matters more as payment businesses keep moving into hotel bookings, as with Flex's acquisition of Selfbook. Start with November's payouts this week, while each of those stays is still easy to trace."
+          },
+          {
+            "type": "paragraph",
+            "text": "Source: Oravel Stays Limited, Red Herring Prospectus (5 December 2026)"
+          },
+          {
+            "type": "paragraph",
+            "text": "This column first appeared on HospitalityTech Edition: https://hospitalitytechedition.com/opinion/small-properties-refund-and-payout-clock/"
+          }
+        ],
+        "title": "What to write down this month"
+      }
+    ],
+    "title": "Small Properties Should Write Down Their Refund and Payout Clock",
+    "date": "9 December 2026"
+  },
+  {
     "readTime": "5 min read",
     "summary": "New central and state homestay support asks owners to prove occupancy and compliance on paper. Sanket Modi says start the records first.",
     "category": "Operations",
